@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <!-- Seamless kankotri paper: handmade grain + small gold lotus buttis on a diagonal lattice. Drawn for this site. -->
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <!-- stitchTiles keeps the noise continuous across tile edges -->
+    <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 .45  0 0 0 0 .33  0 0 0 0 .2  0 0 0 .08 0"/>
+  </filter>
+  <rect width="160" height="160" filter="url(#grain)"/>
+
+  <g fill="none" stroke="#b08a4a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity=".3">
+    <g id="lotus" transform="translate(40 40)">
+      <path d="M0 6C-3 2-3-4 0-9C3-4 3 2 0 6Z"/>
+      <path d="M0 6C-6 5-9 0-10-5C-5-4-2 0 0 6Z"/>
+      <path d="M0 6C6 5 9 0 10-5C5-4 2 0 0 6Z"/>
+      <path d="M-12 4C-8 7-3 7 0 6C3 7 8 7 12 4"/>
+    </g>
+    <use href="#lotus" transform="translate(80 80)"/>
+  </g>
+  <g fill="#b08a4a" opacity=".25">
+    <circle cx="120" cy="40" r="1.3"/><circle cx="40" cy="120" r="1.3"/>
+  </g>
+</svg>
