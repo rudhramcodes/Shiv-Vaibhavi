@@ -305,7 +305,10 @@
   /* ---------- contact + footer ---------- */
   .phones { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 22px; }
   footer { background: var(--teal-dk); color: var(--paper); text-align: center; padding: 34px 20px 40px; }
-  footer .script { font-size: 2.4rem; color: var(--gold-lt); }
+  footer .script { font-size: clamp(1.9rem, 7vw, 2.4rem); color: var(--gold-lt); }
+  /* shehnai players either side of the names, horns turned outward */
+  .foot-names { display: flex; align-items: center; justify-content: center; gap: clamp(6px, 2.5vw, 28px); margin-bottom: 6px; }
+  .foot-names img { height: clamp(78px, 21vw, 140px); width: auto; flex: none; }
   footer p { font-size: .9rem; opacity: .85; margin-top: 4px; }
 
   /* gentle reveal on scroll; content stays visible without JS */
@@ -705,7 +708,11 @@
 
 <div class="shrubs" aria-hidden="true"></div>
 <footer>
-  <p class="script">Shiv &amp; Vaibhavi</p>
+  <div class="foot-names">
+    <img src="assets/art/web/19-shehnai-l.webp" alt="" width="227" height="375" loading="lazy">
+    <p class="script">Shiv &amp; Vaibhavi</p>
+    <img src="assets/art/web/19-shehnai-r.webp" alt="" width="241" height="413" loading="lazy">
+  </div>
   <p>25 · 02 · 2027 · Surat</p>
   <p>|| May Shrinathji's grace always be with you ||</p>
 </footer>
