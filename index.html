@@ -1,843 +1,2474 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shiv weds Vaibhavi · Wedding Invitation</title>
-<meta name="description" content="Shiv weds Vaibhavi · Thursday, 25 February 2027 · Surat">
-<meta property="og:title" content="Shiv weds Vaibhavi">
-<meta property="og:description" content="Wedding invitation · Thursday, 25 February 2027 · Surat">
-<meta property="og:image" content="images/web/img-5070.jpg">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f6eee3">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%23143f3e'/%3E%3Cpath fill='%23e0c48e' d='M20 9c4 5 4 12 0 18c-4-6-4-13 0-18zM20 27c-5-2-9-7-10-13c6 1 9 7 10 13zM20 27c1-6 4-12 10-13c-1 6-5 11-10 13z'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Jost:wght@400;500&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add('js', 'gsap-pending')</script>
-<style>
-  /* Palette taken from the kankotri's light pages: peach-ivory paper, teal sanctum, antique gold, maroon lettering */
-  :root {
-    --paper: #f6eee3; --page: #f6eee3; --card: #fffaf3; --line: #e6d5bc;
-    --ink: #3b2a22; --muted: #6e5b4d;
-    --maroon: #7a1f2b; --teal: #1f5c5a; --teal-dk: #143f3e;
-    --gold: #b08a4a; --gold-dk: #86662f; --gold-lt: #e0c48e;
-    --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
-    --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
-  }
-  * { box-sizing: border-box; margin: 0; }
-  html { scroll-behavior: smooth; }
-  body {
-    font: 400 17px/1.65 "Jost", system-ui, sans-serif; color: var(--ink);
-    background: var(--paper);
-    -webkit-text-size-adjust: 100%;
-  }
-  /* custom kankotri paper (assets/art/web/kankotri-paper.svg): handmade grain + sparse gold lotus buttis.
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shiv weds Vaibhavi · Wedding Invitation</title>
+    <meta
+      name="description"
+      content="With the blessings of Shrinathji, you are warmly invited to celebrate the wedding of Shiv and Vaibhavi on 25 February 2027 in Surat."
+    />
+    <link rel="canonical" href="https://shiv-vaibhavi.vercel.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Shiv weds Vaibhavi" />
+    <meta property="og:url" content="https://shiv-vaibhavi.vercel.app/" />
+    <meta property="og:title" content="Shiv weds Vaibhavi · Wedding Invitation" />
+    <meta
+      property="og:description"
+      content="With the blessings of Shrinathji, you are warmly invited to celebrate the wedding of Shiv and Vaibhavi on 25 February 2027 in Surat."
+    />
+    <meta property="og:image" content="https://shiv-vaibhavi.vercel.app/assets/share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Shiv and Vaibhavi, wedding invitation, 25 February 2027, Surat" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f6eee3" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%23143f3e'/%3E%3Cpath fill='%23e0c48e' d='M20 9c4 5 4 12 0 18c-4-6-4-13 0-18zM20 27c-5-2-9-7-10-13c6 1 9 7 10 13zM20 27c1-6 4-12 10-13c-1 6-5 11-10 13z'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Jost:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      document.documentElement.classList.add("js", "gsap-pending");
+    </script>
+    <style>
+      /* Palette taken from the kankotri's light pages: peach-ivory paper, teal sanctum, antique gold, maroon lettering */
+      :root {
+        --paper: #f6eee3;
+        --page: #f6eee3;
+        --card: #fffaf3;
+        --line: #e6d5bc;
+        --ink: #3b2a22;
+        --muted: #6e5b4d;
+        --maroon: #7a1f2b;
+        --teal: #1f5c5a;
+        --teal-dk: #143f3e;
+        --gold: #b08a4a;
+        --gold-dk: #86662f;
+        --gold-lt: #e0c48e;
+        --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+        --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font:
+          400 17px/1.65 "Jost",
+          system-ui,
+          sans-serif;
+        color: var(--ink);
+        background: var(--paper);
+        -webkit-text-size-adjust: 100%;
+      }
+      /* custom kankotri paper (assets/art/web/kankotri-paper.svg): handmade grain + sparse gold lotus buttis.
      It sits on a fixed layer behind the page, so it stays still and only the content (cards included) moves over it.
      (A fixed layer rather than background-attachment: fixed, which phone Safari ignores.) */
-  body::before {
-    content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
-    background: url("assets/art/web/kankotri-paper.svg") 0 0 / 160px 160px repeat;
-  }
-  h1, h2, h3, .serif { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; line-height: 1.15; }
-  .script { font-family: "Great Vibes", "Cormorant Garamond", Georgia, serif; font-weight: 400; }
-  a { color: inherit; }
-  :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
-  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
-  section { padding: 76px 0; scroll-margin-top: 56px; }
-  .flip { transform: scaleX(-1); }
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        background: url("assets/art/web/kankotri-paper.svg") 0 0 / 160px 160px
+          repeat;
+      }
+      h1,
+      h2,
+      h3,
+      .serif {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-weight: 600;
+        line-height: 1.15;
+      }
+      .script {
+        font-family: "Great Vibes", "Cormorant Garamond", Georgia, serif;
+        font-weight: 400;
+      }
+      a {
+        color: inherit;
+      }
+      :focus-visible {
+        outline: 2px solid var(--gold);
+        outline-offset: 3px;
+      }
+      .wrap {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      section {
+        padding: 76px 0;
+        scroll-margin-top: 56px;
+      }
+      .flip {
+        transform: scaleX(-1);
+      }
 
-  /* ---------- top bar ---------- */
-  .bar {
-    position: sticky; top: 0; z-index: 20; height: 56px;
-    background: rgba(246,238,227,.9); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line);
-  }
-  .bar .wrap { display: flex; align-items: center; gap: 24px; height: 100%; }
-  .mono { display: inline-flex; align-items: center; min-height: 44px; font-size: 1.9rem; color: var(--maroon); text-decoration: none; line-height: 1; flex: none; }
-  .bar ul { display: flex; gap: 22px; list-style: none; padding: 0; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
-  .bar ul::-webkit-scrollbar { display: none; }
-  .bar ul a {
-    display: block; padding: 16px 0 14px; font-size: .78rem; letter-spacing: .16em; text-transform: uppercase;
-    text-decoration: none; white-space: nowrap; position: relative; min-height: 44px; transition: color .15s var(--ease-out);
-  }
-  .bar ul a::after {
-    content: ""; position: absolute; left: 0; right: 0; bottom: 10px; height: 1px; background: var(--gold);
-    scale: 0 1; transform-origin: left; transition: scale .15s var(--ease-out);
-  }
-  .bar ul a[aria-current="true"] { color: var(--teal); }
-  .menu-btn { display: none; margin-left: auto; width: 44px; height: 44px; align-items: center; justify-content: center; padding: 0; border: 0; background: none; color: var(--maroon); cursor: pointer; }
-  .menu-btn span, .menu-btn span::before, .menu-btn span::after { display: block; width: 22px; height: 2px; border-radius: 2px; background: currentColor; transition: background .2s, translate .2s var(--ease-out), rotate .2s var(--ease-out); }
-  .menu-btn span { position: relative; }
-  .menu-btn span::before, .menu-btn span::after { content: ""; position: absolute; left: 0; }
-  .menu-btn span::before { top: -7px; } .menu-btn span::after { top: 7px; }
-  .bar.open .menu-btn span { background: transparent; }
-  .bar.open .menu-btn span::before { translate: 0 7px; rotate: 45deg; }
-  .bar.open .menu-btn span::after { translate: 0 -7px; rotate: -45deg; }
-  .bar ul a[aria-current="true"]::after { scale: 1 1; }
+      /* ---------- top bar ---------- */
+      .bar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        height: 56px;
+        background: rgba(246, 238, 227, 0.9);
+        backdrop-filter: blur(8px);
+        border-bottom: 1px solid var(--line);
+      }
+      .bar .wrap {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        height: 100%;
+      }
+      .mono {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        font-size: 1.9rem;
+        color: var(--maroon);
+        text-decoration: none;
+        line-height: 1;
+        flex: none;
+      }
+      .bar ul {
+        display: flex;
+        gap: 22px;
+        list-style: none;
+        padding: 0;
+        margin-left: auto;
+        overflow-x: auto;
+        scrollbar-width: none;
+      }
+      .bar ul::-webkit-scrollbar {
+        display: none;
+      }
+      .bar ul a {
+        display: block;
+        padding: 16px 0 14px;
+        font-size: 0.78rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        text-decoration: none;
+        white-space: nowrap;
+        position: relative;
+        min-height: 44px;
+        transition: color 0.15s var(--ease-out);
+      }
+      .bar ul a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 10px;
+        height: 1px;
+        background: var(--gold);
+        scale: 0 1;
+        transform-origin: left;
+        transition: scale 0.15s var(--ease-out);
+      }
+      .bar ul a[aria-current="true"] {
+        color: var(--teal);
+      }
+      .menu-btn {
+        display: none;
+        margin-left: auto;
+        width: 44px;
+        height: 44px;
+        align-items: center;
+        justify-content: center;
+        padding: 0;
+        border: 0;
+        background: none;
+        color: var(--maroon);
+        cursor: pointer;
+      }
+      .menu-btn span,
+      .menu-btn span::before,
+      .menu-btn span::after {
+        display: block;
+        width: 22px;
+        height: 2px;
+        border-radius: 2px;
+        background: currentColor;
+        transition:
+          background 0.2s,
+          translate 0.2s var(--ease-out),
+          rotate 0.2s var(--ease-out);
+      }
+      .menu-btn span {
+        position: relative;
+      }
+      .menu-btn span::before,
+      .menu-btn span::after {
+        content: "";
+        position: absolute;
+        left: 0;
+      }
+      .menu-btn span::before {
+        top: -7px;
+      }
+      .menu-btn span::after {
+        top: 7px;
+      }
+      .bar.open .menu-btn span {
+        background: transparent;
+      }
+      .bar.open .menu-btn span::before {
+        translate: 0 7px;
+        rotate: 45deg;
+      }
+      .bar.open .menu-btn span::after {
+        translate: 0 -7px;
+        rotate: -45deg;
+      }
+      .bar ul a[aria-current="true"]::after {
+        scale: 1 1;
+      }
 
-  /* skip link: hidden until a keyboard user tabs to it */
-  .skip {
-    position: fixed; top: 8px; left: 8px; z-index: 50; padding: 12px 18px; border-radius: 4px;
-    background: var(--teal); color: #fff; text-decoration: none; translate: 0 -150%;
-  }
-  .skip:focus-visible { translate: none; }
+      /* skip link: hidden until a keyboard user tabs to it */
+      .skip {
+        position: fixed;
+        top: 8px;
+        left: 8px;
+        z-index: 50;
+        padding: 12px 18px;
+        border-radius: 4px;
+        background: var(--teal);
+        color: #fff;
+        text-decoration: none;
+        translate: 0 -150%;
+      }
+      .skip:focus-visible {
+        translate: none;
+      }
 
-  /* ---------- hero ---------- */
-  .hero {
-    position: relative; min-height: calc(100svh - 56px); padding: 0; overflow: hidden;
-    display: flex; flex-direction: column; align-items: center; text-align: center;
-    background: radial-gradient(ellipse at 50% 75%, #fff8ee 0%, transparent 65%), var(--page); /* no lotuses behind the names */
-  }
-  .garland-art { display: flex; justify-content: center; width: 100%; height: clamp(104px, 17vw, 210px); overflow: hidden; flex: none; position: relative; z-index: 2; pointer-events: none; }
-  .garland-art img { height: 100%; width: auto; flex: none; }
-  .eyebrow { font-size: .78rem; letter-spacing: .22em; text-transform: uppercase; color: var(--gold-dk); }
-  /* hero text rhythm: each line is trimmed to its visible letters (cap height to baseline), so these margins are the real gaps.
+      /* ---------- hero ---------- */
+      .hero {
+        position: relative;
+        min-height: calc(100svh - 56px);
+        padding: 0;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        background:
+          radial-gradient(ellipse at 50% 75%, #fff8ee 0%, transparent 65%),
+          var(--page); /* no lotuses behind the names */
+      }
+      .garland-art {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        height: clamp(104px, 17vw, 210px);
+        overflow: hidden;
+        flex: none;
+        position: relative;
+        z-index: 2;
+        pointer-events: none;
+      }
+      .garland-art img {
+        height: 100%;
+        width: auto;
+        flex: none;
+      }
+      .eyebrow {
+        font-size: 0.78rem;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--gold-dk);
+      }
+      /* hero text rhythm: each line is trimmed to its visible letters (cap height to baseline), so these margins are the real gaps.
      Big step between blessing, names, date and buttons; a small step keeps the date and the Samvat line together. */
-  .hero > .eyebrow, .hero h1, .date-row { text-box: trim-both cap alphabetic; }
-  .hero .eyebrow { margin-top: 20px; position: relative; }
-  .hero > .eyebrow:first-of-type { margin-top: clamp(28px, 4vw, 48px); } /* breathing room under the garland */
-  .hero h1 { font-family: "Great Vibes", "Cormorant Garamond", Georgia, serif; font-weight: 400; color: var(--maroon); font-size: clamp(3.4rem, 13vw, 6.6rem); line-height: 1.15; margin-top: clamp(34px, 4vw, 50px); position: relative; } /* a little extra above: the S and V swashes rise past cap height */
-  .hero h1 .amp { color: var(--gold-dk); font-size: .7em; padding: 0 .1em; }
-  .date-row { margin-top: clamp(28px, 3.4vw, 40px); font-size: clamp(1.05rem, 4.4vw, 1.35rem); font-weight: 500; position: relative; }
-  .date-row i { display: inline-block; width: 6px; height: 6px; margin: 0 14px; vertical-align: .28em; background: var(--gold); transform: rotate(45deg); }
-  .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: clamp(30px, 3.6vw, 42px); position: relative; z-index: 3; }
-  .btn {
-    display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 24px; border-radius: 999px;
-    background: var(--teal); color: #fff; border: 1px solid var(--teal); text-decoration: none; cursor: pointer;
-    font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; transition: background .15s, color .15s, translate .15s var(--ease-out), scale .09s var(--ease-out);
-  }
-  .btn.ghost { background: rgba(246,238,227,.85); color: var(--teal); }
-  .btn:active { scale: .97; }
-  .btn svg { width: 16px; height: 16px; }
+      .hero > .eyebrow,
+      .hero h1,
+      .date-row {
+        text-box: trim-both cap alphabetic;
+      }
+      .hero .eyebrow {
+        margin-top: 20px;
+        position: relative;
+      }
+      .hero > .eyebrow:first-of-type {
+        margin-top: clamp(28px, 4vw, 48px);
+      } /* breathing room under the garland */
+      .hero h1 {
+        font-family: "Great Vibes", "Cormorant Garamond", Georgia, serif;
+        font-weight: 400;
+        color: var(--maroon);
+        font-size: clamp(3.4rem, 13vw, 6.6rem);
+        line-height: 1.15;
+        margin-top: clamp(34px, 4vw, 50px);
+        position: relative;
+      } /* a little extra above: the S and V swashes rise past cap height */
+      .hero h1 .amp {
+        color: var(--gold-dk);
+        font-size: 0.7em;
+        padding: 0 0.1em;
+      }
+      .date-row {
+        margin-top: clamp(28px, 3.4vw, 40px);
+        font-size: clamp(1.05rem, 4.4vw, 1.35rem);
+        font-weight: 500;
+        position: relative;
+      }
+      .date-row i {
+        display: inline-block;
+        width: 6px;
+        height: 6px;
+        margin: 0 14px;
+        vertical-align: 0.28em;
+        background: var(--gold);
+        transform: rotate(45deg);
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+        margin-top: clamp(30px, 3.6vw, 42px);
+        position: relative;
+        z-index: 3;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        min-height: 46px;
+        padding: 0 24px;
+        border-radius: 999px;
+        background: var(--teal);
+        color: #fff;
+        border: 1px solid var(--teal);
+        text-decoration: none;
+        cursor: pointer;
+        font-size: 0.78rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        transition:
+          background 0.15s,
+          color 0.15s,
+          translate 0.15s var(--ease-out),
+          scale 0.09s var(--ease-out);
+      }
+      .btn.ghost {
+        background: rgba(246, 238, 227, 0.85);
+        color: var(--teal);
+      }
+      .btn:active {
+        scale: 0.97;
+      }
+      .btn svg {
+        width: 16px;
+        height: 16px;
+      }
 
-  /* painted haveli garden behind the opening screen, faded into the paper towards the top so the names stay clear */
-  .hero-bg {
-    position: absolute; inset: 0; pointer-events: none; opacity: .5;
-    background: url("assets/art/web/10-haveli-garden.webp") center bottom / cover no-repeat;
-    -webkit-mask-image: linear-gradient(to bottom, transparent 8%, rgba(0,0,0,.55) 38%, #000 70%);
-    mask-image: linear-gradient(to bottom, transparent 8%, rgba(0,0,0,.55) 38%, #000 70%);
-  }
-  /* phones: a tall screen would zoom into the pond; show the haveli itself behind the arch instead */
-  @media (max-width: 599px) { .hero-bg { background-size: 250% auto; } }
+      /* painted haveli garden behind the opening screen, faded into the paper towards the top so the names stay clear */
+      .hero-bg {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        opacity: 0.5;
+        background: url("assets/art/web/10-haveli-garden.webp") center bottom /
+          cover no-repeat;
+        -webkit-mask-image: linear-gradient(
+          to bottom,
+          transparent 8%,
+          rgba(0, 0, 0, 0.55) 38%,
+          #000 70%
+        );
+        mask-image: linear-gradient(
+          to bottom,
+          transparent 8%,
+          rgba(0, 0, 0, 0.55) 38%,
+          #000 70%
+        );
+      }
+      /* phones: a tall screen would zoom into the pond; show the haveli itself behind the arch instead */
+      @media (max-width: 599px) {
+        .hero-bg {
+          background-size: 250% auto;
+        }
+      }
 
-  .scene { position: relative; width: min(100%, 1240px); margin: auto auto 0; padding-top: 28px; }
-  .scene > * { position: absolute; bottom: 0; height: auto; }
-  /* the painted arch, with a teal sanctum and Shrinathji set into its opening (measured: 33-67% across, from 49% down) */
-  .stage { position: relative; width: 54%; aspect-ratio: 1300 / 1247; margin: 0 auto; }
-  .stage > * { position: absolute; }
-  .sanctum { left: 32%; width: 36%; top: 47%; bottom: 1%; overflow: hidden; background: radial-gradient(ellipse at 50% 40%, #2f7d79, var(--teal-dk) 72%); }
-  .glow { inset: 0; position: absolute; background: radial-gradient(circle at 50% 42%, rgba(246,238,227,.9), transparent 55%); opacity: .14; }
-  .shrinathji { left: 50%; bottom: 1.5%; height: 49.5%; width: auto; translate: -50% 0; filter: drop-shadow(0 6px 14px rgba(0,0,0,.35)); }
-  .arch { inset: 0; width: 100%; height: 100%; }
-  .scene .banana { width: 21%; bottom: 9%; } .banana.l { left: 1%; } .banana.r { right: 1%; }
-  .scene .pea { width: 9%; bottom: 3%; } .scene .pea.l { left: 17%; } .scene .pea.r { right: 17%; }
-  .scene .herd { width: 34%; bottom: -3%; z-index: 1; } .scene .herd.l { left: -2%; } .scene .herd.r { right: -2%; }
-  @media (max-width: 599px) {
-    .stage { width: 72%; }
-    .scene .banana { width: 26%; bottom: 14%; }
-    .scene .pea { width: 12%; } .scene .pea.l { left: 4%; } .scene .pea.r { right: 4%; }
-    .scene .herd { width: 44%; bottom: -4%; } .scene .herd.l { left: -6%; } .scene .herd.r { right: -6%; }
-  }
+      .scene {
+        position: relative;
+        width: min(100%, 1240px);
+        margin: auto auto 0;
+        padding-top: 28px;
+      }
+      .scene > * {
+        position: absolute;
+        bottom: 0;
+        height: auto;
+      }
+      /* the painted arch, with a teal sanctum and Shrinathji set into its opening (measured: 33-67% across, from 49% down) */
+      .stage {
+        position: relative;
+        width: 54%;
+        aspect-ratio: 1300 / 1247;
+        margin: 0 auto;
+      }
+      .stage > * {
+        position: absolute;
+      }
+      .sanctum {
+        left: 32%;
+        width: 36%;
+        top: 47%;
+        bottom: 1%;
+        overflow: hidden;
+        background: radial-gradient(
+          ellipse at 50% 40%,
+          #2f7d79,
+          var(--teal-dk) 72%
+        );
+      }
+      .glow {
+        inset: 0;
+        position: absolute;
+        background: radial-gradient(
+          circle at 50% 42%,
+          rgba(246, 238, 227, 0.9),
+          transparent 55%
+        );
+        opacity: 0.14;
+      }
+      .shrinathji {
+        left: 50%;
+        bottom: 1.5%;
+        height: 49.5%;
+        width: auto;
+        translate: -50% 0;
+        filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.35));
+      }
+      .arch {
+        inset: 0;
+        width: 100%;
+        height: 100%;
+      }
+      .scene .banana {
+        width: 21%;
+        bottom: 9%;
+      }
+      .banana.l {
+        left: 1%;
+      }
+      .banana.r {
+        right: 1%;
+      }
+      .scene .pea {
+        width: 9%;
+        bottom: 3%;
+      }
+      .scene .pea.l {
+        left: 17%;
+      }
+      .scene .pea.r {
+        right: 17%;
+      }
+      .scene .herd {
+        width: 34%;
+        bottom: -3%;
+        z-index: 1;
+      }
+      .scene .herd.l {
+        left: -2%;
+      }
+      .scene .herd.r {
+        right: -2%;
+      }
+      @media (max-width: 599px) {
+        .stage {
+          width: 72%;
+        }
+        .scene .banana {
+          width: 26%;
+          bottom: 14%;
+        }
+        .scene .pea {
+          width: 12%;
+        }
+        .scene .pea.l {
+          left: 4%;
+        }
+        .scene .pea.r {
+          right: 4%;
+        }
+        .scene .herd {
+          width: 44%;
+          bottom: -4%;
+        }
+        .scene .herd.l {
+          left: -6%;
+        }
+        .scene .herd.r {
+          right: -6%;
+        }
+      }
 
-  .shrubs {
-    height: 64px; width: 100%; position: relative; z-index: 2; flex: none;
-    background:
-      radial-gradient(circle, #fff 2.5px, transparent 3px) 8px 40px / 34px 12px repeat-x,
-      radial-gradient(circle, #fff 2px, transparent 2.5px) 25px 52px / 34px 10px repeat-x,
-      radial-gradient(circle at 50% 100%, var(--teal) 26px, transparent 27px) 0 18px / 44px 46px repeat-x,
-      radial-gradient(circle at 50% 100%, var(--teal-dk) 30px, transparent 31px) 22px 26px / 52px 38px repeat-x,
-      linear-gradient(transparent 52px, var(--teal-dk) 52px);
-  }
-  .hero .shrubs { margin-top: -26px; }
+      .shrubs {
+        height: 64px;
+        width: 100%;
+        position: relative;
+        z-index: 2;
+        flex: none;
+        background:
+          radial-gradient(circle, #fff 2.5px, transparent 3px) 8px 40px / 34px
+            12px repeat-x,
+          radial-gradient(circle, #fff 2px, transparent 2.5px) 25px 52px / 34px
+            10px repeat-x,
+          radial-gradient(
+              circle at 50% 100%,
+              var(--teal) 26px,
+              transparent 27px
+            )
+            0 18px / 44px 46px repeat-x,
+          radial-gradient(
+              circle at 50% 100%,
+              var(--teal-dk) 30px,
+              transparent 31px
+            )
+            22px 26px / 52px 38px repeat-x,
+          linear-gradient(transparent 52px, var(--teal-dk) 52px);
+      }
+      .hero .shrubs {
+        margin-top: -26px;
+      }
 
-  /* ---------- section heading ---------- */
-  .head { text-align: center; }
-  /* text on the patterned paper sits on a soft plain-paper halo, so no motif ever runs behind letters */
-  .head, .host { position: relative; isolation: isolate; }
-  .head::before, .host::before {
-    content: ""; position: absolute; inset: -32px -56px; z-index: -1; pointer-events: none;
-    background: radial-gradient(closest-side, var(--page) 72%, rgba(246,238,227,0));
-  }
-  .feature .head::before { display: none; } /* the teal section has no lotus paper */
-  main { overflow-x: clip; }
-  .head h2 { font-size: clamp(2.2rem, 7vw, 3.1rem); color: var(--maroon); margin-top: 6px; letter-spacing: -.01em; text-wrap: balance; }
-  .divider { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 12px; color: var(--gold); }
-  .divider::before, .divider::after { content: ""; width: 64px; height: 1px; background: currentColor; }
-  .divider svg { width: 34px; height: 17px; }
+      /* ---------- section heading ---------- */
+      .head {
+        text-align: center;
+      }
+      /* text on the patterned paper sits on a soft plain-paper halo, so no motif ever runs behind letters */
+      .head,
+      .host {
+        position: relative;
+        isolation: isolate;
+      }
+      .head::before,
+      .host::before {
+        content: "";
+        position: absolute;
+        inset: -32px -56px;
+        z-index: -1;
+        pointer-events: none;
+        background: radial-gradient(
+          closest-side,
+          var(--page) 72%,
+          rgba(246, 238, 227, 0)
+        );
+      }
+      .feature .head::before {
+        display: none;
+      } /* the teal section has no lotus paper */
+      main {
+        overflow-x: clip;
+      }
+      .head h2 {
+        font-size: clamp(2.2rem, 7vw, 3.1rem);
+        color: var(--maroon);
+        margin-top: 6px;
+        letter-spacing: -0.01em;
+        text-wrap: balance;
+      }
+      .divider {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 12px;
+        color: var(--gold);
+      }
+      .divider::before,
+      .divider::after {
+        content: "";
+        width: 64px;
+        height: 1px;
+        background: currentColor;
+      }
+      .divider svg {
+        width: 34px;
+        height: 17px;
+      }
 
-  /* ---------- invitation card (double gold frame, like the printed card) ---------- */
-  .card {
-    max-width: 760px; margin: 40px auto 0; padding: 48px 28px; text-align: center;
-    /* ornate frame (assets/art/web/14-card-frame.webp): four mirrored corners joined by the dotted band; drawn over the padding, so layout keeps a slim border */
-    border: 12px solid transparent;
-    border-image: url("assets/art/web/14-card-frame.webp") 305 303 / clamp(72px, 13vw, 170px) round;
-    box-shadow: 0 24px 50px -30px rgba(59,42,34,.35);
-  }
-  /* peacock-on-branch painting perched on the card's top-right corner, facing in */
-  .card { position: relative; }
-  #invitation { overflow-x: clip; }
-  /* the small "Invited by" card: a smaller frame, and room so text and buttons clear its corners */
-  .card.has-corners { padding: 84px 28px 96px; }
-  .card.has-corners { border-image-width: clamp(64px, 9vw, 110px); border-image-source: url("assets/art/web/14-card-frame-contact.webp"); } /* flourishes top-right and bottom-left only */
-  /* invitation card: the peacock (top-right) and lotuses (bottom-left) take those corners, so there the frame is just the dotted band */
-  .card.has-orn { border-image-source: url("assets/art/web/14-card-frame-invite.webp"); }
-  /* a pair of lotuses rising at the bottom-left corner, blooms leaning in; stems fade out at the bottom */
-  .card-lotus {
-    --l: clamp(68px, 9vw, 124px);
-    position: absolute; bottom: 1px; width: var(--l); /* stems end, faded, on the card's bottom edge */ height: auto; pointer-events: none;
-    filter: drop-shadow(0 6px 12px rgba(59,42,34,.16));
-    -webkit-mask-image: linear-gradient(to top, transparent, #000 18%); mask-image: linear-gradient(to top, transparent, #000 18%);
-  }
-  .card-lotus.l { left: 2px; } /* whole flower stays inside the card */
-  .card-orn {
-    --o: clamp(96px, 14vw, 190px);
-    position: absolute; top: calc(var(--o) * -.85); /* claws (48% down the 340x597 painting) land on the card's top edge */ width: var(--o); height: auto; pointer-events: none;
-    filter: drop-shadow(0 8px 14px rgba(59,42,34,.18));
-    /* the tail runs to the painting's bottom edge; fade its tip into the card */
-    -webkit-mask-image: linear-gradient(to top, transparent, #000 14%); mask-image: linear-gradient(to top, transparent, #000 14%);
-  }
-  .card-orn.r { right: clamp(-60px, -4vw, -12px); }
-  @media (min-width: 760px) { .card.has-orn { padding-top: 96px; margin-top: 110px; } }
-  @media (max-width: 759px) { .card.has-orn { padding-top: 108px; margin-top: 104px; padding-bottom: 108px; } } /* keep the blessing clear of the peacocks */
-  .card, .event { background: var(--card); }
-  .card p { max-width: 54ch; margin: 10px auto 0; text-wrap: pretty; }
-  .names { margin: 22px 0 6px; }
-  .names .script { display: block; font-size: clamp(2.6rem, 10vw, 3.4rem); color: var(--maroon); line-height: 1.1; }
-  .names small { font-size: .78rem; letter-spacing: .18em; color: var(--gold-dk); }
-  .names .with { display: block; margin: 10px 0 4px; font-family: "Cormorant Garamond", serif; font-style: italic; color: var(--gold-dk); font-size: 1.1rem; }
-  .parents { color: var(--muted); font-size: .95rem; }
-  .when-big { font-family: "Cormorant Garamond", serif; font-size: 1.4rem; color: var(--teal); font-weight: 600; }
-  .elders { margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--line); }
-  .elders ul { list-style: none; padding: 0; margin-top: 8px; color: var(--muted); font-size: .95rem; }
+      /* ---------- invitation card (double gold frame, like the printed card) ---------- */
+      .card {
+        max-width: 760px;
+        margin: 40px auto 0;
+        padding: 48px 28px;
+        text-align: center;
+        /* ornate frame (assets/art/web/14-card-frame.webp): four mirrored corners joined by the dotted band; drawn over the padding, so layout keeps a slim border */
+        border: 12px solid transparent;
+        border-image: url("assets/art/web/14-card-frame.webp") 305 303 /
+          clamp(72px, 13vw, 170px) round;
+        box-shadow: 0 24px 50px -30px rgba(59, 42, 34, 0.35);
+      }
+      /* peacock-on-branch painting perched on the card's top-right corner, facing in */
+      .card {
+        position: relative;
+      }
+      #invitation {
+        overflow-x: clip;
+      }
+      /* the small "Invited by" card: a smaller frame, and room so text and buttons clear its corners */
+      .card.has-corners {
+        padding: 84px 28px 96px;
+      }
+      .card.has-corners {
+        border-image-width: clamp(64px, 9vw, 110px);
+        border-image-source: url("assets/art/web/14-card-frame-contact.webp");
+      } /* flourishes top-right and bottom-left only */
+      /* invitation card: the peacock (top-right) and lotuses (bottom-left) take those corners, so there the frame is just the dotted band */
+      .card.has-orn {
+        border-image-source: url("assets/art/web/14-card-frame-invite.webp");
+      }
+      /* a pair of lotuses rising at the bottom-left corner, blooms leaning in; stems fade out at the bottom */
+      .card-lotus {
+        --l: clamp(68px, 9vw, 124px);
+        position: absolute;
+        bottom: 1px;
+        width: var(--l); /* stems end, faded, on the card's bottom edge */
+        height: auto;
+        pointer-events: none;
+        filter: drop-shadow(0 6px 12px rgba(59, 42, 34, 0.16));
+        -webkit-mask-image: linear-gradient(to top, transparent, #000 18%);
+        mask-image: linear-gradient(to top, transparent, #000 18%);
+      }
+      .card-lotus.l {
+        left: 2px;
+      } /* whole flower stays inside the card */
+      .card-orn {
+        --o: clamp(96px, 14vw, 190px);
+        position: absolute;
+        top: calc(
+          var(--o) * -0.85
+        ); /* claws (48% down the 340x597 painting) land on the card's top edge */
+        width: var(--o);
+        height: auto;
+        pointer-events: none;
+        filter: drop-shadow(0 8px 14px rgba(59, 42, 34, 0.18));
+        /* the tail runs to the painting's bottom edge; fade its tip into the card */
+        -webkit-mask-image: linear-gradient(to top, transparent, #000 14%);
+        mask-image: linear-gradient(to top, transparent, #000 14%);
+      }
+      .card-orn.r {
+        right: clamp(-60px, -4vw, -12px);
+      }
+      @media (min-width: 760px) {
+        .card.has-orn {
+          padding-top: 96px;
+          margin-top: 110px;
+        }
+      }
+      @media (max-width: 759px) {
+        .card.has-orn {
+          padding-top: 108px;
+          margin-top: 104px;
+          padding-bottom: 108px;
+        }
+      } /* keep the blessing clear of the peacocks */
+      .card,
+      .event {
+        background: var(--card);
+      }
+      .card p {
+        max-width: 54ch;
+        margin: 10px auto 0;
+        text-wrap: pretty;
+      }
+      .names {
+        margin: 22px 0 6px;
+      }
+      .names .script {
+        display: block;
+        font-size: clamp(2.6rem, 10vw, 3.4rem);
+        color: var(--maroon);
+        line-height: 1.1;
+      }
+      .names small {
+        font-size: 0.78rem;
+        letter-spacing: 0.18em;
+        color: var(--gold-dk);
+      }
+      .names .with {
+        display: block;
+        margin: 10px 0 4px;
+        font-family: "Cormorant Garamond", serif;
+        font-style: italic;
+        color: var(--gold-dk);
+        font-size: 1.1rem;
+      }
+      .parents {
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+      .when-big {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.4rem;
+        color: var(--teal);
+        font-weight: 600;
+      }
+      .elders {
+        margin-top: 30px;
+        padding-top: 22px;
+        border-top: 1px solid var(--line);
+      }
+      .elders ul {
+        list-style: none;
+        padding: 0;
+        margin-top: 8px;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
 
-  /* countdown: open teal numerals on the card, divided by fine gold rules */
-  .count { display: flex; justify-content: center; margin-top: 30px; }
-  .count div { padding: 2px clamp(8px, 2.6vw, 18px); color: var(--teal); }
-  .count div + div { border-left: 1px solid var(--line); }
-  .count b { display: block; font: 600 clamp(1.9rem, 6vw, 2.6rem)/1.1 "Cormorant Garamond", serif; font-variant-numeric: lining-nums tabular-nums; }
-  .count span { font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-dk); }
+      /* countdown: open teal numerals on the card, divided by fine gold rules */
+      .count {
+        display: flex;
+        justify-content: center;
+        margin-top: 30px;
+      }
+      .count div {
+        padding: 2px clamp(8px, 2.6vw, 18px);
+        color: var(--teal);
+      }
+      .count div + div {
+        border-left: 1px solid var(--line);
+      }
+      .count b {
+        display: block;
+        font:
+          600 clamp(1.9rem, 6vw, 2.6rem)/1.1 "Cormorant Garamond",
+          serif;
+        font-variant-numeric: lining-nums tabular-nums;
+      }
+      .count span {
+        font-size: 0.75rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--gold-dk);
+      }
 
-  /* ---------- event cards ---------- */
-  /* event cards: photo left, details right. Each deck stacks as you scroll: every card sticks under the menu a little
+      /* ---------- event cards ---------- */
+      /* event cards: photo left, details right. Each deck stacks as you scroll: every card sticks under the menu a little
      lower than the one before, and the next slides up over it, leaving the earlier cards' top edges showing. */
-  .deck { display: grid; gap: 28px; margin-top: 40px; }
-  .event {
-    --top: calc(80px + var(--i, 0) * 20px);
-    position: sticky; top: var(--top); align-self: start;
-    display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); min-height: 0;
-    border-radius: 8px; border-top-right-radius: 0; overflow: hidden; text-align: left; background: var(--card);
-    box-shadow: 0 -1px 0 rgba(176,138,74,.35), 0 22px 44px -22px rgba(59,42,34,.45);
-  }
-  /* a square photo sets the card height (about 400px on a laptop), so cards stay compact and the deck can stack.
+      .deck {
+        display: grid;
+        gap: 28px;
+        margin-top: 40px;
+      }
+      .event {
+        --top: calc(80px + var(--i, 0) * 20px);
+        position: sticky;
+        top: var(--top);
+        align-self: start;
+        display: grid;
+        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+        min-height: 0;
+        border-radius: 8px;
+        border-top-right-radius: 0;
+        overflow: hidden;
+        text-align: left;
+        background: var(--card);
+        box-shadow:
+          0 -1px 0 rgba(176, 138, 74, 0.35),
+          0 22px 44px -22px rgba(59, 42, 34, 0.45);
+      }
+      /* a square photo sets the card height (about 400px on a laptop), so cards stay compact and the deck can stack.
      Photos are portraits of the couple standing, so the crop keeps the top (faces) and trims the bottom. */
-  .event-photo { width: 100%; height: 100%; aspect-ratio: 1; object-fit: cover; object-position: 50% var(--fy, 18%); display: block; } /* --fy per photo: where the faces sit */
-  .event-body { position: relative; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: clamp(28px, 4vw, 52px); }
-  .when-date { color: var(--teal); font-weight: 500; font-size: 1rem; margin-top: 6px; }
-  .event h3 { font-size: clamp(1.7rem, 3vw, 2.2rem); color: var(--maroon); }
-  /* a screen too short to show a whole card gets the deck laid out flat, so nothing is covered before it's read */
-  .deck.flat .event { position: relative; top: auto; }
+      .event-photo {
+        width: 100%;
+        height: 100%;
+        aspect-ratio: 1;
+        object-fit: cover;
+        object-position: 50% var(--fy, 18%);
+        display: block;
+      } /* --fy per photo: where the faces sit */
+      .event-body {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding: clamp(28px, 4vw, 52px);
+      }
+      .when-date {
+        color: var(--teal);
+        font-weight: 500;
+        font-size: 1rem;
+        margin-top: 6px;
+      }
+      .event h3 {
+        font-size: clamp(1.7rem, 3vw, 2.2rem);
+        color: var(--maroon);
+      }
+      /* a screen too short to show a whole card gets the deck laid out flat, so nothing is covered before it's read */
+      .deck.flat .event {
+        position: relative;
+        top: auto;
+      }
 
-  .event h3 em { font-size: .7em; color: var(--gold-dk); font-weight: 500; }
-  .meta { color: var(--teal); font-weight: 500; font-size: .95rem; margin-top: 2px; }
-  .event p { font-size: .95rem; margin-top: 8px; text-wrap: pretty; }
-  .addr { color: var(--muted); }
-  .map {
-    display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin-top: 2px; position: relative;
-    color: var(--teal); text-decoration: none; font-size: .76rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase;
-  }
-  .map::before, .map::after { content: ""; position: absolute; left: 0; right: 0; bottom: 9px; height: 1px; background: var(--gold); }
-  .map::after { background: var(--teal); scale: 0 1; transform-origin: left; transition: scale .15s var(--ease-out); }
-  .map svg { width: 14px; height: 14px; }
-  .host { text-align: center; margin-top: 34px; }
-  .host b { display: block; font: 600 1.3rem "Cormorant Garamond", serif; color: var(--maroon); }
+      .event h3 em {
+        font-size: 0.7em;
+        color: var(--gold-dk);
+        font-weight: 500;
+      }
+      .meta {
+        color: var(--teal);
+        font-weight: 500;
+        font-size: 0.95rem;
+        margin-top: 2px;
+      }
+      .event p {
+        font-size: 0.95rem;
+        margin-top: 8px;
+        text-wrap: pretty;
+      }
+      .addr {
+        color: var(--muted);
+      }
+      .map {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        min-height: 44px;
+        margin-top: 2px;
+        position: relative;
+        color: var(--teal);
+        text-decoration: none;
+        font-size: 0.76rem;
+        font-weight: 500;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+      .map::before,
+      .map::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 9px;
+        height: 1px;
+        background: var(--gold);
+      }
+      .map::after {
+        background: var(--teal);
+        scale: 0 1;
+        transform-origin: left;
+        transition: scale 0.15s var(--ease-out);
+      }
+      .map svg {
+        width: 14px;
+        height: 14px;
+      }
+      .host {
+        text-align: center;
+        margin-top: 34px;
+      }
+      .host b {
+        display: block;
+        font:
+          600 1.3rem "Cormorant Garamond",
+          serif;
+        color: var(--maroon);
+      }
 
-  /* wedding day: the deep teal of the kankotri's sanctum */
-  .feature {
-    color: var(--paper);
-    background: var(--teal-dk) radial-gradient(rgba(224,196,142,.14) 1px, transparent 1.3px) 0 0 / 22px 22px fixed; /* dots stay still while the cards move */
-  }
-  .feature .head h2 { color: var(--paper); }
-  .feature .eyebrow { color: var(--gold-lt); }
-  .mukh { display: block; width: clamp(120px, 24vw, 170px); height: auto; margin: 0 auto 14px; filter: drop-shadow(0 14px 26px rgba(0,0,0,.4)); }
-  .feature .couple { font-size: clamp(2.2rem, 8vw, 3rem); color: var(--gold-lt); margin-top: 14px; }
-  /* event cards have no outline; the gold corner ornament is their border, flush in the top-right corner (painted as a top-left corner, so mirrored) */
-  .event-corner { position: absolute; top: 0; right: 0; width: clamp(66px, 8vw, 104px); height: auto; transform: scaleX(-1); opacity: .55; pointer-events: none; }
-  .feature .event { color: var(--ink); border-color: transparent; }
+      /* wedding day: the deep teal of the kankotri's sanctum */
+      .feature {
+        color: var(--paper);
+        background: var(--teal-dk)
+          radial-gradient(rgba(224, 196, 142, 0.14) 1px, transparent 1.3px) 0
+          0 / 22px 22px fixed; /* dots stay still while the cards move */
+      }
+      .feature .head h2 {
+        color: var(--paper);
+      }
+      .feature .eyebrow {
+        color: var(--gold-lt);
+      }
+      .mukh {
+        display: block;
+        width: clamp(120px, 24vw, 170px);
+        height: auto;
+        margin: 0 auto 14px;
+        filter: drop-shadow(0 14px 26px rgba(0, 0, 0, 0.4));
+      }
+      .feature .couple {
+        font-size: clamp(2.2rem, 8vw, 3rem);
+        color: var(--gold-lt);
+        margin-top: 14px;
+      }
+      /* event cards have no outline; the gold corner ornament is their border, flush in the top-right corner (painted as a top-left corner, so mirrored) */
+      .event-corner {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: clamp(66px, 8vw, 104px);
+        height: auto;
+        transform: scaleX(-1);
+        opacity: 0.55;
+        pointer-events: none;
+      }
+      .feature .event {
+        color: var(--ink);
+        border-color: transparent;
+      }
 
-  /* pastel haveli inserts between sections, like the card's coloured inserts */
-  .band-wrap { padding: 0 20px; }
-  .band {
-    position: relative; max-width: 1000px; margin: 0 auto; aspect-ratio: 5 / 2; overflow: hidden;
-    border: 1px solid var(--gold); border-radius: 4px;
-  }
-  /* hooves sit on the panel's bottom edge, with a faint shadow so the animals stand rather than float */
-  .band > * { position: absolute; bottom: 0; filter: drop-shadow(0 3px 2px rgba(59,42,34,.22)); }
-  .band .herd { width: 30%; height: auto; } .band .herd.l { left: 12%; } .band .herd.r { right: 12%; }
-  .band .pea { width: 8.5%; height: auto; }
-  /* centrepiece like the opening scene: the arch with Shrinathji, plantains behind the herds */
-  .band .stage { position: absolute; left: 50%; bottom: 0; width: 40%; margin: 0; translate: -50% 0; filter: none; }
-  .band .banana { width: 15%; height: auto; bottom: 8%; filter: none; }
-  .band .banana.l { left: 21%; } .band .banana.r { right: 21%; } .band .pea.l { left: 2.5%; } .band .pea.r { right: 2.5%; }
-  .band { background: linear-gradient(var(--tint), var(--tint)), url("assets/art/web/10-haveli-garden.webp") center 38% / cover; }
-  .band.peach { --tint: rgba(246,222,198,.45); background-position: center, center 70%; }
+      /* pastel haveli inserts between sections, like the card's coloured inserts */
+      .band-wrap {
+        padding: 0 20px;
+      }
+      .band {
+        position: relative;
+        max-width: 1000px;
+        margin: 0 auto;
+        aspect-ratio: 5 / 2;
+        overflow: hidden;
+        border: 1px solid var(--gold);
+        border-radius: 4px;
+      }
+      /* hooves sit on the panel's bottom edge, with a faint shadow so the animals stand rather than float */
+      .band > * {
+        position: absolute;
+        bottom: 0;
+        filter: drop-shadow(0 3px 2px rgba(59, 42, 34, 0.22));
+      }
+      .band .herd {
+        width: 30%;
+        height: auto;
+      }
+      .band .herd.l {
+        left: 12%;
+      }
+      .band .herd.r {
+        right: 12%;
+      }
+      .band .pea {
+        width: 8.5%;
+        height: auto;
+      }
+      /* centrepiece like the opening scene: the arch with Shrinathji, plantains behind the herds */
+      .band .stage {
+        position: absolute;
+        left: 50%;
+        bottom: 0;
+        width: 40%;
+        margin: 0;
+        translate: -50% 0;
+        filter: none;
+      }
+      .band .banana {
+        width: 15%;
+        height: auto;
+        bottom: 8%;
+        filter: none;
+      }
+      .band .banana.l {
+        left: 21%;
+      }
+      .band .banana.r {
+        right: 21%;
+      }
+      .band .pea.l {
+        left: 2.5%;
+      }
+      .band .pea.r {
+        right: 2.5%;
+      }
+      .band {
+        background:
+          linear-gradient(var(--tint), var(--tint)),
+          url("assets/art/web/10-haveli-garden.webp") center 38% / cover;
+      }
+      .band.peach {
+        --tint: rgba(246, 222, 198, 0.45);
+        background-position:
+          center,
+          center 70%;
+      }
 
-  /* ---------- photos ---------- */
-  .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 40px; }
-  .gallery a { display: block; overflow: hidden; border-radius: 4px; }
-  .gallery a:first-child { grid-column: span 2; } /* lead photo full width on phones: 1 + 8 fills the 2-column grid */
-  .gallery img { width: 100%; height: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; transition: scale .4s var(--ease-out); }
+      /* ---------- photos ---------- */
+      .gallery {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin-top: 40px;
+      }
+      .gallery a {
+        display: block;
+        overflow: hidden;
+        border-radius: 4px;
+      }
+      .gallery a:first-child {
+        grid-column: span 2;
+      } /* lead photo full width on phones: 1 + 8 fills the 2-column grid */
+      .gallery img {
+        width: 100%;
+        height: 100%;
+        aspect-ratio: 3 / 4;
+        object-fit: cover;
+        display: block;
+        transition: scale 0.4s var(--ease-out);
+      }
 
-  /* photo viewer: full screen, photo fitted, arrows at the sides, close top-right */
-  .lightbox { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(24,16,12,.94); color: #fff; }
-  .lightbox[open] { display: flex; align-items: center; justify-content: center; }
-  .lightbox::backdrop { background: transparent; }
-  .lightbox img { max-width: 94vw; max-height: 84dvh; object-fit: contain; border-radius: 4px; box-shadow: 0 20px 60px rgba(0,0,0,.5); animation: lb-in .25s var(--ease-out); }
-  @keyframes lb-in { from { opacity: 0; scale: .96; } }
-  .lb-btn { position: absolute; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 50%; background: rgba(255,255,255,.14); color: #fff; cursor: pointer; transition: background .15s; }
-  .lb-btn:hover { background: rgba(255,255,255,.26); }
-  .lb-btn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-  .lb-close { top: max(14px, env(safe-area-inset-top)); right: 14px; }
-  .lb-prev { left: 10px; top: 50%; translate: 0 -50%; } .lb-next { right: 10px; top: 50%; translate: 0 -50%; }
-  .lb-count { position: absolute; bottom: max(16px, env(safe-area-inset-bottom)); left: 0; right: 0; text-align: center; font-size: .85rem; letter-spacing: .12em; opacity: .8; }
-  html:has(.lightbox[open]) { overflow: hidden; } /* the page behind stays put */
-  @media (prefers-reduced-motion: reduce) { .lightbox img { animation: none; } }
+      /* photo viewer: full screen, photo fitted, arrows at the sides, close top-right */
+      .lightbox {
+        width: 100vw;
+        height: 100dvh;
+        max-width: none;
+        max-height: none;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        background: rgba(24, 16, 12, 0.94);
+        color: #fff;
+      }
+      .lightbox[open] {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .lightbox::backdrop {
+        background: transparent;
+      }
+      .lightbox img {
+        max-width: 94vw;
+        max-height: 84dvh;
+        object-fit: contain;
+        border-radius: 4px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        animation: lb-in 0.25s var(--ease-out);
+      }
+      @keyframes lb-in {
+        from {
+          opacity: 0;
+          scale: 0.96;
+        }
+      }
+      .lb-btn {
+        position: absolute;
+        display: grid;
+        place-items: center;
+        width: 48px;
+        height: 48px;
+        padding: 0;
+        border: 0;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.14);
+        color: #fff;
+        cursor: pointer;
+        transition: background 0.15s;
+      }
+      .lb-btn:hover {
+        background: rgba(255, 255, 255, 0.26);
+      }
+      .lb-btn svg {
+        width: 22px;
+        height: 22px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .lb-close {
+        top: max(14px, env(safe-area-inset-top));
+        right: 14px;
+      }
+      .lb-prev {
+        left: 10px;
+        top: 50%;
+        translate: 0 -50%;
+      }
+      .lb-next {
+        right: 10px;
+        top: 50%;
+        translate: 0 -50%;
+      }
+      .lb-count {
+        position: absolute;
+        bottom: max(16px, env(safe-area-inset-bottom));
+        left: 0;
+        right: 0;
+        text-align: center;
+        font-size: 0.85rem;
+        letter-spacing: 0.12em;
+        opacity: 0.8;
+      }
+      html:has(.lightbox[open]) {
+        overflow: hidden;
+      } /* the page behind stays put */
+      @media (prefers-reduced-motion: reduce) {
+        .lightbox img {
+          animation: none;
+        }
+      }
 
-  /* ---------- contact + footer ---------- */
-  .phones { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 22px; }
-  footer { background: var(--teal-dk); color: var(--paper); text-align: center; padding: 34px 20px 40px; }
-  footer .script { font-size: clamp(1.9rem, 7vw, 2.4rem); color: var(--gold-lt); }
-  /* shehnai players either side of the names, horns turned outward */
-  .foot-names { display: flex; align-items: center; justify-content: center; gap: clamp(6px, 2.5vw, 28px); margin-bottom: 6px; }
-  .foot-names img { height: clamp(78px, 21vw, 140px); width: auto; flex: none; }
-  footer p { font-size: .9rem; opacity: .85; margin-top: 4px; }
+      /* ---------- contact + footer ---------- */
+      .phones {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 22px;
+      }
+      footer {
+        background: var(--teal-dk);
+        color: var(--paper);
+        text-align: center;
+        padding: 34px 20px 40px;
+      }
+      footer .script {
+        font-size: clamp(1.9rem, 7vw, 2.4rem);
+        color: var(--gold-lt);
+      }
+      /* shehnai players either side of the names, horns turned outward */
+      .foot-names {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: clamp(6px, 2.5vw, 28px);
+        margin-bottom: 6px;
+      }
+      .foot-names img {
+        height: clamp(78px, 21vw, 140px);
+        width: auto;
+        flex: none;
+      }
+      footer p {
+        font-size: 0.9rem;
+        opacity: 0.85;
+        margin-top: 4px;
+      }
 
-  /* gentle reveal on scroll; content stays visible without JS */
-  @media (hover: hover) and (pointer: fine) {
-    .bar ul a:hover { color: var(--teal); }
-    .bar ul a:hover::after, .map:hover::after { scale: 1 1; }
-    .btn:hover { background: var(--teal-dk); translate: 0 -1px; }
-    .btn.ghost:hover { background: var(--teal); color: #fff; }
-    .btn:active { translate: none; }
-    .gallery a:hover img { scale: 1.03; transition-duration: .6s; }
-  }
+      /* gentle reveal on scroll; content stays visible without JS */
+      @media (hover: hover) and (pointer: fine) {
+        .bar ul a:hover {
+          color: var(--teal);
+        }
+        .bar ul a:hover::after,
+        .map:hover::after {
+          scale: 1 1;
+        }
+        .btn:hover {
+          background: var(--teal-dk);
+          translate: 0 -1px;
+        }
+        .btn.ghost:hover {
+          background: var(--teal);
+          color: #fff;
+        }
+        .btn:active {
+          translate: none;
+        }
+        .gallery a:hover img {
+          scale: 1.03;
+          transition-duration: 0.6s;
+        }
+      }
 
-  /* ================= motion =================
+      /* ================= motion =================
      Entrance, reveals and scroll effects run on GSAP + ScrollTrigger (assets/vendor, see the script at the end).
      Only the ambient loops below stay in CSS. Until GSAP has set its start states, the opening-screen pieces stay hidden
      (.gsap-pending); the script always removes that class, so without GSAP the page simply shows everything still. */
-  .gsap-pending :is(.garland-art, .hero-bg, .hero > .eyebrow, .hero h1, .date-row, .actions, .scene > *) { visibility: hidden; }
+      .gsap-pending
+        :is(
+          .garland-art,
+          .hero-bg,
+          .hero > .eyebrow,
+          .hero h1,
+          .date-row,
+          .actions,
+          .scene > *
+        ) {
+        visibility: hidden;
+      }
 
-  /* banana leaves sway as if in a breeze (the individual `rotate` property composes with GSAP's transform) */
-  @keyframes sway { from { rotate: -1.5deg; } to { rotate: 1.5deg; } }
-  .scene .banana { transform-origin: 50% 100%; animation: sway 5s var(--ease-in-out) 1.6s infinite alternate; }
+      /* banana leaves sway as if in a breeze (the individual `rotate` property composes with GSAP's transform) */
+      @keyframes sway {
+        from {
+          rotate: -1.5deg;
+        }
+        to {
+          rotate: 1.5deg;
+        }
+      }
+      .scene .banana {
+        transform-origin: 50% 100%;
+        animation: sway 5s var(--ease-in-out) 1.6s infinite alternate;
+      }
 
-  /* soft breathing glow in the sanctum behind Shrinathji */
-  @keyframes glow { to { opacity: .34; } }
-  .glow { animation: glow 4s var(--ease-in-out) infinite alternate; }
+      /* soft breathing glow in the sanctum behind Shrinathji */
+      @keyframes glow {
+        to {
+          opacity: 0.34;
+        }
+      }
+      .glow {
+        animation: glow 4s var(--ease-in-out) infinite alternate;
+      }
 
-  /* a few marigold and rose petals drifting down the opening screen */
-  .petals { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
-  .petals i {
-    position: absolute; top: 0; left: var(--x); width: 11px; height: 7px; border-radius: 70% 0 70% 0;
-    background: var(--c, #e8892b); opacity: 0; animation: fall var(--t) linear var(--w) infinite;
-  }
-  @keyframes fall {
-    0%   { translate: 0 -20px; rotate: 0deg; opacity: 0; }
-    10%, 85% { opacity: .85; }
-    100% { translate: 60px 88svh; rotate: 320deg; opacity: 0; }
-  }
+      /* a few marigold and rose petals drifting down the opening screen */
+      .petals {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        overflow: hidden;
+      }
+      .petals i {
+        position: absolute;
+        top: 0;
+        left: var(--x);
+        width: 11px;
+        height: 7px;
+        border-radius: 70% 0 70% 0;
+        background: var(--c, #e8892b);
+        opacity: 0;
+        animation: fall var(--t) linear var(--w) infinite;
+      }
+      @keyframes fall {
+        0% {
+          translate: 0 -20px;
+          rotate: 0deg;
+          opacity: 0;
+        }
+        10%,
+        85% {
+          opacity: 0.85;
+        }
+        100% {
+          translate: 60px 88svh;
+          rotate: 320deg;
+          opacity: 0;
+        }
+      }
 
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    .petals, .glow, .scene .banana { animation: none; }
-    .petals { display: none; }
-  }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        .petals,
+        .glow,
+        .scene .banana {
+          animation: none;
+        }
+        .petals {
+          display: none;
+        }
+      }
 
-  @media (max-width: 759px) {
-    .event { --top: calc(68px + var(--i, 0) * 12px); grid-template-columns: 1fr; min-height: 0; }
-    .event-photo { height: clamp(140px, 24vh, 210px); aspect-ratio: auto; object-position: 50% var(--fy-m, var(--fy, 18%)); } /* phone strip: its own face focus point per photo (--fy-m) */
-    .event-body { padding: 18px 20px 12px; }
-    .event h3 { font-size: 1.55rem; }
-    .event p { font-size: .92rem; margin-top: 6px; }
-    /* the section menu slides sideways on phones: fade its right edge so the hidden links are hinted */
-    /* section menu: a hamburger that drops a full-width list below the bar */
-    .menu-btn { display: inline-flex; }
-    .bar ul {
-      position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; margin: 0; padding: 6px 20px 14px;
-      overflow: visible; background: var(--paper); border-bottom: 1px solid var(--line); box-shadow: 0 18px 30px -18px rgba(59,42,34,.35);
-      opacity: 0; visibility: hidden; translate: 0 -8px; transition: opacity .2s var(--ease-out), translate .2s var(--ease-out), visibility 0s .2s;
-    }
-    .bar.open ul { opacity: 1; visibility: visible; translate: none; transition-delay: 0s; }
-    .bar ul a { padding: 14px 4px; font-size: .9rem; border-bottom: 1px solid var(--line); }
-    .bar ul li:last-child a { border-bottom: 0; }
-    .bar ul a::after { display: none; }
-    /* cow panel: on a phone a 5:2 strip is tiny, so it becomes a taller rounded card with a bigger centrepiece */
-    .band { aspect-ratio: 6 / 5; border-radius: 12px; }
-    .band .stage { width: 66%; }
-    .band .herd { width: 46%; } .band .herd.l { left: -6%; } .band .herd.r { right: -6%; }
-    .band .banana { width: 28%; bottom: 22%; } .band .banana.l { left: 2%; } .band .banana.r { right: 2%; }
-    .band .pea { width: 13%; bottom: 14%; z-index: 0; } .band .pea.l { left: 1%; } .band .pea.r { right: 1%; }
-    /* opening screen fits what a phone shows below its browser bar (svh = the visible height with the bar showing):
+      @media (max-width: 759px) {
+        .event {
+          --top: calc(68px + var(--i, 0) * 12px);
+          grid-template-columns: 1fr;
+          min-height: 0;
+        }
+        .event-photo {
+          height: clamp(140px, 24vh, 210px);
+          aspect-ratio: auto;
+          object-position: 50% var(--fy-m, var(--fy, 18%));
+        } /* phone strip: its own face focus point per photo (--fy-m) */
+        .event-body {
+          padding: 18px 20px 12px;
+        }
+        .event h3 {
+          font-size: 1.55rem;
+        }
+        .event p {
+          font-size: 0.92rem;
+          margin-top: 6px;
+        }
+        /* the section menu slides sideways on phones: fade its right edge so the hidden links are hinted */
+        /* section menu: a hamburger that drops a full-width list below the bar */
+        .menu-btn {
+          display: inline-flex;
+        }
+        .bar ul {
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          flex-direction: column;
+          gap: 0;
+          margin: 0;
+          padding: 6px 20px 14px;
+          overflow: visible;
+          background: var(--paper);
+          border-bottom: 1px solid var(--line);
+          box-shadow: 0 18px 30px -18px rgba(59, 42, 34, 0.35);
+          opacity: 0;
+          visibility: hidden;
+          translate: 0 -8px;
+          transition:
+            opacity 0.2s var(--ease-out),
+            translate 0.2s var(--ease-out),
+            visibility 0s 0.2s;
+        }
+        .bar.open ul {
+          opacity: 1;
+          visibility: visible;
+          translate: none;
+          transition-delay: 0s;
+        }
+        .bar ul a {
+          padding: 14px 4px;
+          font-size: 0.9rem;
+          border-bottom: 1px solid var(--line);
+        }
+        .bar ul li:last-child a {
+          border-bottom: 0;
+        }
+        .bar ul a::after {
+          display: none;
+        }
+        /* cow panel: on a phone a 5:2 strip is tiny, so it becomes a taller rounded card with a bigger centrepiece */
+        .band {
+          aspect-ratio: 6 / 5;
+          border-radius: 12px;
+        }
+        .band .stage {
+          width: 66%;
+        }
+        .band .herd {
+          width: 46%;
+        }
+        .band .herd.l {
+          left: -6%;
+        }
+        .band .herd.r {
+          right: -6%;
+        }
+        .band .banana {
+          width: 28%;
+          bottom: 22%;
+        }
+        .band .banana.l {
+          left: 2%;
+        }
+        .band .banana.r {
+          right: 2%;
+        }
+        .band .pea {
+          width: 13%;
+          bottom: 14%;
+          z-index: 0;
+        }
+        .band .pea.l {
+          left: 1%;
+        }
+        .band .pea.r {
+          right: 1%;
+        }
+        /* opening screen fits what a phone shows below its browser bar (svh = the visible height with the bar showing):
        a lighter garland, tighter gaps, and an arch sized to the height that's left */
-    .garland-art { height: 78px; }
-    .hero > .eyebrow:first-of-type { margin-top: 18px; }
-    .hero h1 { margin-top: 24px; }
-    .date-row { margin-top: 20px; }
-    .hero .eyebrow { margin-top: 14px; }
-    .actions { margin-top: 22px; }
-    .scene { padding-top: 10px; }
-    .scene .stage { width: clamp(150px, calc((100svh - 470px) * 1.04), 72%); }
-    /* hero buttons: one above the other, equal width */
-    .actions { flex-direction: column; align-items: center; align-self: stretch; padding: 0 20px; }
-    .actions .btn { width: min(280px, 100%); justify-content: center; }
-  }
-  @media (max-width: 380px) {
-    .card { padding-left: 18px; padding-right: 18px; }  /* smallest phones: more room for the invitation text inside the frame */
-    .count div { padding-left: 6px; padding-right: 6px; }
-  }
-  @media (min-width: 760px) {
-    .card { padding: 60px 64px; }
-    .gallery { grid-template-columns: repeat(4, 1fr); }
-    .gallery a:first-child { grid-column: span 2; grid-row: span 2; }
-  }
-</style>
-</head>
-<body>
+        .garland-art {
+          height: 78px;
+        }
+        .hero > .eyebrow:first-of-type {
+          margin-top: 18px;
+        }
+        .hero h1 {
+          margin-top: 24px;
+        }
+        .date-row {
+          margin-top: 20px;
+        }
+        .hero .eyebrow {
+          margin-top: 14px;
+        }
+        .actions {
+          margin-top: 22px;
+        }
+        .scene {
+          padding-top: 10px;
+        }
+        .scene .stage {
+          width: clamp(150px, calc((100svh - 470px) * 1.04), 72%);
+        }
+        /* hero buttons: one above the other, equal width */
+        .actions {
+          flex-direction: column;
+          align-items: center;
+          align-self: stretch;
+          padding: 0 20px;
+        }
+        .actions .btn {
+          width: min(280px, 100%);
+          justify-content: center;
+        }
+      }
+      @media (max-width: 380px) {
+        .card {
+          padding-left: 18px;
+          padding-right: 18px;
+        } /* smallest phones: more room for the invitation text inside the frame */
+        .count div {
+          padding-left: 6px;
+          padding-right: 6px;
+        }
+      }
+      @media (min-width: 760px) {
+        .card {
+          padding: 60px 64px;
+        }
+        .gallery {
+          grid-template-columns: repeat(4, 1fr);
+        }
+        .gallery a:first-child {
+          grid-column: span 2;
+          grid-row: span 2;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Drawn parts reused with <use>: lotus divider, haveli facade, icons. The Pichwai paintings are files in assets/art/web/. -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <symbol id="lotus" viewBox="0 0 40 20">
+          <path
+            fill="currentColor"
+            d="M20 1c4 5 4 12 0 18c-4-6-4-13 0-18zM20 19C15 17 10 12 9 6c6 1 10 7 11 13zM20 19c1-6 5-12 11-13c-1 6-6 11-11 13zM20 19c-6 0-12-3-16-8c6-1 12 2 16 8zM20 19c4-6 10-9 16-8c-4 5-10 8-16 8z"
+            opacity=".9"
+          />
+        </symbol>
 
-<!-- Drawn parts reused with <use>: lotus divider, haveli facade, icons. The Pichwai paintings are files in assets/art/web/. -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="lotus" viewBox="0 0 40 20"><path fill="currentColor" d="M20 1c4 5 4 12 0 18c-4-6-4-13 0-18zM20 19C15 17 10 12 9 6c6 1 10 7 11 13zM20 19c1-6 5-12 11-13c-1 6-6 11-11 13zM20 19c-6 0-12-3-16-8c6-1 12 2 16 8zM20 19c4-6 10-9 16-8c-4 5-10 8-16 8z" opacity=".9"/></symbol>
+        <symbol id="pin" viewBox="0 0 24 24">
+          <path
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"
+          />
+          <circle
+            cx="12"
+            cy="9.5"
+            r="2.5"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          />
+        </symbol>
+        <symbol id="phone" viewBox="0 0 24 24">
+          <path
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linejoin="round"
+            d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"
+          />
+        </symbol>
+      </defs>
+    </svg>
 
+    <a class="skip" href="#invitation">Skip to the invitation</a>
 
-
-
-
-
-
-
-    <symbol id="pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
-    <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
-  </defs>
-</svg>
-
-<a class="skip" href="#invitation">Skip to the invitation</a>
-
-<nav class="bar" aria-label="Sections">
-  <div class="wrap">
-    <a class="mono script" href="#top" aria-label="Back to top">S &amp; V</a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu"><span></span></button>
-    <ul id="site-menu">
-      <li><a href="#invitation">Invitation</a></li>
-      <li><a href="#ceremonies">Ceremonies</a></li>
-      <li><a href="#wedding">Wedding</a></li>
-      <li><a href="#reception">Reception</a></li>
-      <li><a href="#photos">Photos</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
-</nav>
-
-<!-- Hero: modelled on the kankotri's ceremonies page (garlands, havelis, arch, cows) -->
-<header class="hero" id="top">
-  <!-- garland repeats mirrored, so every seam meets its own reflection -->
-  <div class="garland-art" aria-hidden="true"><img class="flip" src="assets/art/web/08-garland-top.webp" alt="" width="1400" height="453"><img src="assets/art/web/08-garland-top.webp" alt="" width="1400" height="453"><img class="flip" src="assets/art/web/08-garland-top.webp" alt="" width="1400" height="453"><img src="assets/art/web/08-garland-top.webp" alt="" width="1400" height="453"><img class="flip" src="assets/art/web/08-garland-top.webp" alt="" width="1400" height="453"></div>
-  <div class="hero-bg" aria-hidden="true"></div>
-  <div class="petals" aria-hidden="true"><i style="--x:6%;--t:13s;--w:0s"></i><i style="--x:18%;--t:16s;--w:4s;--c:#d9738a"></i><i style="--x:31%;--t:12s;--w:7s"></i><i style="--x:44%;--t:17s;--w:2s;--c:#f2b35a"></i><i style="--x:57%;--t:14s;--w:9s;--c:#d9738a"></i><i style="--x:69%;--t:15s;--w:1s"></i><i style="--x:81%;--t:12s;--w:5s;--c:#f2b35a"></i><i style="--x:92%;--t:16s;--w:8s;--c:#d9738a"></i></div>
-
-  <p class="eyebrow">|| Shri Ganeshaya Namah ||</p>
-  <h1>Shiv <span class="amp">&amp;</span> Vaibhavi</h1>
-  <p class="date-row serif">25 February 2027 <i></i> Surat</p>
-  <p class="eyebrow">Samvat 2083 · Maha Vad Pancham</p>
-  <div class="actions">
-    <a class="btn" href="#invitation">Open invitation</a>
-  </div>
-
-  <div class="scene">
-    <img class="banana l" src="assets/art/web/07-banana-plant.webp" alt="" width="475" height="520">
-    <img class="banana r flip" src="assets/art/web/07-banana-plant.webp" alt="" width="475" height="520">
-    <div class="stage" role="img" aria-label="Shrinathji framed by a golden temple arch">
-      <div class="sanctum"><i class="glow"></i></div>
-      <img class="shrinathji" src="assets/art/web/01-shrinathji-full.webp" alt="" width="519" height="1060" fetchpriority="high">
-      <img class="arch" src="assets/art/web/03-arch-gateway.webp" alt="" width="1300" height="1247" fetchpriority="high">
-    </div>
-    <img class="pea l" src="assets/art/web/06-peacock.webp" alt="" width="297" height="640">
-    <img class="pea r flip" src="assets/art/web/06-peacock.webp" alt="" width="297" height="640">
-    <img class="herd l flip" src="assets/art/web/05-cows-left.webp" alt="" width="900" height="518">
-    <img class="herd r" src="assets/art/web/05-cows-left.webp" alt="" width="900" height="518">
-  </div>
-  <div class="shrubs" aria-hidden="true"></div>
-</header>
-
-<main>
-  <!-- Mangal Parinay -->
-  <section id="invitation">
-    <div class="wrap">
-      <div class="head reveal">
-        <p class="eyebrow">Mangal Parinay</p>
-        <h2>The Wedding</h2>
-        <div class="divider"><svg><use href="#lotus"/></svg></div>
+    <nav class="bar" aria-label="Sections">
+      <div class="wrap">
+        <a class="mono script" href="#top" aria-label="Back to top"
+          >S &amp; V</a
+        >
+        <button
+          class="menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-menu"
+          aria-label="Open menu"
+        >
+          <span></span>
+        </button>
+        <ul id="site-menu">
+          <li><a href="#invitation">Invitation</a></li>
+          <li><a href="#ceremonies">Ceremonies</a></li>
+          <li><a href="#wedding">Wedding</a></li>
+          <li><a href="#reception">Reception</a></li>
+          <li><a href="#photos">Photos</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
       </div>
-      <div class="card has-orn reveal">
-        <img class="card-orn r" src="assets/art/web/09-peacock-branch.webp" alt="" width="340" height="597" loading="lazy">
-        <img class="card-lotus l" src="assets/art/web/11-lotus-pair.webp" alt="" width="300" height="410" loading="lazy">
-        <p class="eyebrow">|| Shri Ganeshaya Namah ||</p>
-        <p style="margin-top:26px">Dear family and friends,</p>
-        <p>With great joy we share that, with the blessings of our Kuldevi Shri Chamunda Maa and the grace of Shri Ranchhodraiji, the wedding of</p>
-        <div class="names">
-          <span class="script">Chi. Shiv</span><small>C.A.</small>
-          <p class="parents">son of A.Sau. Vaishaliben &amp; Shri Manishkumar Gamanlal Taliyawala</p>
-          <span class="with">with</span>
-          <span class="script">Chi. Vaibhavi</span><small>C.A.</small>
-          <p class="parents">daughter of A.Sau. Padminiben &amp; Shri Rajeshkumar Manharlal Khamaniwala</p>
+    </nav>
+
+    <!-- Hero: modelled on the kankotri's ceremonies page (garlands, havelis, arch, cows) -->
+    <header class="hero" id="top">
+      <!-- garland repeats mirrored, so every seam meets its own reflection -->
+      <div class="garland-art" aria-hidden="true">
+        <img
+          class="flip"
+          src="assets/art/web/08-garland-top.webp"
+          alt=""
+          width="1400"
+          height="453"
+        /><img
+          src="assets/art/web/08-garland-top.webp"
+          alt=""
+          width="1400"
+          height="453"
+        /><img
+          class="flip"
+          src="assets/art/web/08-garland-top.webp"
+          alt=""
+          width="1400"
+          height="453"
+        /><img
+          src="assets/art/web/08-garland-top.webp"
+          alt=""
+          width="1400"
+          height="453"
+        /><img
+          class="flip"
+          src="assets/art/web/08-garland-top.webp"
+          alt=""
+          width="1400"
+          height="453"
+        />
+      </div>
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="petals" aria-hidden="true">
+        <i style="--x: 6%; --t: 13s; --w: 0s"></i
+        ><i style="--x: 18%; --t: 16s; --w: 4s; --c: #d9738a"></i
+        ><i style="--x: 31%; --t: 12s; --w: 7s"></i
+        ><i style="--x: 44%; --t: 17s; --w: 2s; --c: #f2b35a"></i
+        ><i style="--x: 57%; --t: 14s; --w: 9s; --c: #d9738a"></i
+        ><i style="--x: 69%; --t: 15s; --w: 1s"></i
+        ><i style="--x: 81%; --t: 12s; --w: 5s; --c: #f2b35a"></i
+        ><i style="--x: 92%; --t: 16s; --w: 8s; --c: #d9738a"></i>
+      </div>
+
+      <p class="eyebrow">|| Shri Ganeshaya Namah ||</p>
+      <h1>Shiv <span class="amp">&amp;</span> Vaibhavi</h1>
+      <p class="date-row serif">25 February 2027 <i></i> Surat</p>
+      <p class="eyebrow">Samvat 2083 · Maha Vad Pancham</p>
+      <div class="actions">
+        <a class="btn" href="#invitation">Open invitation</a>
+      </div>
+
+      <div class="scene">
+        <img
+          class="banana l"
+          src="assets/art/web/07-banana-plant.webp"
+          alt=""
+          width="475"
+          height="520"
+        />
+        <img
+          class="banana r flip"
+          src="assets/art/web/07-banana-plant.webp"
+          alt=""
+          width="475"
+          height="520"
+        />
+        <div
+          class="stage"
+          role="img"
+          aria-label="Shrinathji framed by a golden temple arch"
+        >
+          <div class="sanctum"><i class="glow"></i></div>
+          <img
+            class="shrinathji"
+            src="assets/art/web/01-shrinathji-full.webp"
+            alt=""
+            width="519"
+            height="1060"
+            fetchpriority="high"
+          />
+          <img
+            class="arch"
+            src="assets/art/web/03-arch-gateway.webp"
+            alt=""
+            width="1300"
+            height="1247"
+            fetchpriority="high"
+          />
         </div>
-        <p>is set for</p>
-        <p class="when-big">25 February 2027 · 9:00 PM</p>
-        <p class="parents">Samvat 2083, Maha Vad Pancham</p>
-        <p>Please join the celebrations and bless the newlyweds.</p>
+        <img
+          class="pea l"
+          src="assets/art/web/06-peacock.webp"
+          alt=""
+          width="297"
+          height="640"
+        />
+        <img
+          class="pea r flip"
+          src="assets/art/web/06-peacock.webp"
+          alt=""
+          width="297"
+          height="640"
+        />
+        <img
+          class="herd l flip"
+          src="assets/art/web/05-cows-left.webp"
+          alt=""
+          width="900"
+          height="518"
+        />
+        <img
+          class="herd r"
+          src="assets/art/web/05-cows-left.webp"
+          alt=""
+          width="900"
+          height="518"
+        />
+      </div>
+      <div class="shrubs" aria-hidden="true"></div>
+    </header>
 
-        <div class="count" aria-label="Countdown to the wedding">
-          <div><b id="d">–</b><span>Days</span></div>
-          <div><b id="h">–</b><span>Hours</span></div>
-          <div><b id="m">–</b><span>Minutes</span></div>
-          <div><b id="sec">–</b><span>Seconds</span></div>
+    <main>
+      <!-- Mangal Parinay -->
+      <section id="invitation">
+        <div class="wrap">
+          <div class="head reveal">
+            <p class="eyebrow">Mangal Parinay</p>
+            <h2>The Wedding</h2>
+            <div class="divider">
+              <svg><use href="#lotus" /></svg>
+            </div>
+          </div>
+          <div class="card has-orn reveal">
+            <img
+              class="card-orn r"
+              src="assets/art/web/09-peacock-branch.webp"
+              alt=""
+              width="340"
+              height="597"
+              loading="lazy"
+            />
+            <img
+              class="card-lotus l"
+              src="assets/art/web/11-lotus-pair.webp"
+              alt=""
+              width="300"
+              height="410"
+              loading="lazy"
+            />
+            <p class="eyebrow">|| Shri Ganeshaya Namah ||</p>
+            <p style="margin-top: 26px">Dear family and friends,</p>
+            <p>
+              With great joy we share that, with the blessings of our Kuldevi
+              Shri Chamunda Maa and the grace of Shri Ranchhodraiji, the wedding
+              of
+            </p>
+            <div class="names">
+              <span class="script">Chi. Shiv</span><small>C.A.</small>
+              <p class="parents">
+                son of A.Sau. Vaishaliben &amp; Shri Manishkumar Gamanlal
+                Taliyawala
+              </p>
+              <span class="with">with</span>
+              <span class="script">Chi. Vaibhavi</span><small>C.A.</small>
+              <p class="parents">
+                daughter of A.Sau. Padminiben &amp; Shri Rajeshkumar Manharlal
+                Khamaniwala
+              </p>
+            </div>
+            <p>is set for</p>
+            <p class="when-big">25 February 2027 · 9:00 PM</p>
+            <p class="parents">Samvat 2083, Maha Vad Pancham</p>
+            <p>Please join the celebrations and bless the newlyweds.</p>
+
+            <div class="count" aria-label="Countdown to the wedding">
+              <div><b id="d">–</b><span>Days</span></div>
+              <div><b id="h">–</b><span>Hours</span></div>
+              <div><b id="m">–</b><span>Minutes</span></div>
+              <div><b id="sec">–</b><span>Seconds</span></div>
+            </div>
+
+            <div class="elders">
+              <p class="eyebrow">With warm regards</p>
+              <ul>
+                <li>Late Gamanlal Mancharam Taliyawala</li>
+                <li>G.Sw. Vasantiben Gamanlal Taliyawala</li>
+                <li>Shri Manishbhai Gamanlal Taliyawala</li>
+                <li>A.Sau. Vaishaliben Manishbhai Taliyawala</li>
+              </ul>
+            </div>
+          </div>
         </div>
+      </section>
 
-        <div class="elders">
-          <p class="eyebrow">With warm regards</p>
-          <ul>
-            <li>Late Gamanlal Mancharam Taliyawala</li>
-            <li>G.Sw. Vasantiben Gamanlal Taliyawala</li>
-            <li>Shri Manishbhai Gamanlal Taliyawala</li>
-            <li>A.Sau. Vaishaliben Manishbhai Taliyawala</li>
-          </ul>
+      <!-- Mangalik Prasango -->
+      <section id="ceremonies">
+        <div class="wrap">
+          <div class="head reveal">
+            <p class="eyebrow">Mangalik Prasango</p>
+            <h2>Pre-wedding Ceremonies</h2>
+            <div class="divider">
+              <svg><use href="#lotus" /></svg>
+            </div>
+          </div>
+          <div class="deck">
+            <article class="event" style="--i: 0">
+              <img
+                class="event-photo"
+                src="images/web/img-4921.jpg"
+                style="--fy: 22%; --fy-m: 33%"
+                alt=""
+                width="900"
+                height="1600"
+                loading="lazy"
+              />
+              <div class="event-body">
+                <img
+                  class="event-corner"
+                  src="assets/art/web/18-gold-corner.webp"
+                  alt=""
+                  width="197"
+                  height="200"
+                  loading="lazy"
+                />
+                <h3>Mosaliya</h3>
+                <p class="when-date">Monday, 8 February 2027</p>
+                <p class="meta">8:00 PM · Tahuko Farm</p>
+                <p>
+                  You are invited to the dinner held for Chi. Shiv's Mosaliya
+                  (Samvat 2083, Maha Sud Bij).
+                </p>
+                <p class="addr">
+                  Shakuntala Orchard, near C.K. Pithawala College, Gaviyar,
+                  Surat
+                </p>
+                <a
+                  class="map"
+                  href="https://www.google.com/maps/search/?api=1&amp;query=Tahuko+Farm+Gaviyar+Surat"
+                  target="_blank"
+                  rel="noopener"
+                  ><svg><use href="#pin" /></svg>Directions</a
+                >
+              </div>
+            </article>
+            <article class="event" data-main-only style="--i: 1">
+              <img
+                class="event-photo"
+                src="images/web/img-5642.jpg"
+                style="--fy: 16%; --fy-m: 30%"
+                alt=""
+                width="900"
+                height="1600"
+                loading="lazy"
+              />
+              <div class="event-body">
+                <img
+                  class="event-corner"
+                  src="assets/art/web/18-gold-corner.webp"
+                  alt=""
+                  width="197"
+                  height="200"
+                  loading="lazy"
+                />
+                <h3>Grahshanti</h3>
+                <p class="when-date">Wednesday, 24 February 2027</p>
+                <p class="meta">4:00 PM · At our residence</p>
+                <p>
+                  You are invited to Chi. Shiv's Grahshanti puja (Samvat 2083,
+                  Maha Vad Choth).
+                </p>
+                <p class="addr">
+                  182/2, Vad Faliyu, opposite Kamnath Mandir, Bhimrad Gam, Surat
+                </p>
+                <a
+                  class="map"
+                  href="https://www.google.com/maps/search/?api=1&amp;query=Kamnath+Mahadev+Mandir+Bhimrad+Surat"
+                  target="_blank"
+                  rel="noopener"
+                  ><svg><use href="#pin" /></svg>Directions</a
+                >
+              </div>
+            </article>
+            <article class="event" data-main-only style="--i: 2">
+              <img
+                class="event-photo"
+                src="images/web/img-4321.jpg"
+                style="--fy: 6%; --fy-m: 5%"
+                alt=""
+                width="900"
+                height="1600"
+                loading="lazy"
+              />
+              <div class="event-body">
+                <img
+                  class="event-corner"
+                  src="assets/art/web/18-gold-corner.webp"
+                  alt=""
+                  width="197"
+                  height="200"
+                  loading="lazy"
+                />
+                <h3>Grahshanti Dinner</h3>
+                <p class="when-date">Wednesday, 24 February 2027</p>
+                <p class="meta">8:00 PM · Bhimrad S.M.C. Party Plot</p>
+                <p>Dinner following the Grahshanti puja.</p>
+                <p class="addr">
+                  Bhimrad S.M.C. Party Plot, Bhimrad Gam, Surat
+                </p>
+                <a
+                  class="map"
+                  href="https://www.google.com/maps/search/?api=1&amp;query=SMC+Party+Plot+Bhimrad+Surat"
+                  target="_blank"
+                  rel="noopener"
+                  ><svg><use href="#pin" /></svg>Directions</a
+                >
+              </div>
+            </article>
+          </div>
+          <p class="host reveal">
+            <span class="eyebrow">Hoping for your presence</span
+            ><b>The Taliyawala Family</b>
+          </p>
+        </div>
+      </section>
+
+      <!-- Wedding day -->
+      <section id="wedding" class="feature">
+        <div class="wrap">
+          <div class="head reveal">
+            <img
+              class="mukh"
+              src="assets/art/web/02-shrinathji-face.webp"
+              alt="Shrinathji"
+              width="400"
+              height="520"
+              loading="lazy"
+            />
+            <p class="eyebrow">Shubh Lagna · Thursday, 25 February 2027</p>
+            <h2>Wedding Day</h2>
+            <div class="divider">
+              <svg><use href="#lotus" /></svg>
+            </div>
+            <p class="couple script">Shiv &amp; Vaibhavi</p>
+          </div>
+          <div class="deck">
+            <article class="event" style="--i: 0">
+              <img
+                class="event-photo"
+                src="images/web/img-7540.jpg"
+                style="--fy: 26%; --fy-m: 38%"
+                alt=""
+                width="900"
+                height="1600"
+                loading="lazy"
+              />
+              <div class="event-body">
+                <img
+                  class="event-corner"
+                  src="assets/art/web/18-gold-corner.webp"
+                  alt=""
+                  width="197"
+                  height="200"
+                  loading="lazy"
+                />
+                <h3>Baraat</h3>
+                <p class="when-date">Thursday, 25 February 2027</p>
+                <p class="meta">7:00 PM · From our residence</p>
+                <p>
+                  As they tie the knot, the baraat leaves our residence at
+                  182/2, Vad Faliyu, opposite Kamnath Mandir, Bhimrad, and
+                  proceeds to Govindji Farm.
+                </p>
+                <p class="addr">
+                  Govindji Farm, opposite Suman Smit PM Yojana, Bhimrad Gam,
+                  Surat
+                </p>
+                <a
+                  class="map"
+                  href="https://www.google.com/maps/search/?api=1&amp;query=Govindji+Farm+Bhimrad+Surat"
+                  target="_blank"
+                  rel="noopener"
+                  ><svg><use href="#pin" /></svg>Directions</a
+                >
+              </div>
+            </article>
+            <article class="event" style="--i: 1">
+              <img
+                class="event-photo"
+                src="images/web/img-5070.jpg"
+                style="--fy: 34%; --fy-m: 40%"
+                alt=""
+                width="900"
+                height="1600"
+                loading="lazy"
+              />
+              <div class="event-body">
+                <img
+                  class="event-corner"
+                  src="assets/art/web/18-gold-corner.webp"
+                  alt=""
+                  width="197"
+                  height="200"
+                  loading="lazy"
+                />
+                <h3>Hastmelap</h3>
+                <p class="when-date">Thursday, 25 February 2027</p>
+                <p class="meta">9:00 PM · Govindji Farm</p>
+                <p>
+                  They promise each other a lifetime together, joining hearts
+                  and hands as they step into married life. Please do come to
+                  bless the couple and add to their happiness.
+                </p>
+                <a
+                  class="map"
+                  href="https://www.google.com/maps/search/?api=1&amp;query=Govindji+Farm+Bhimrad+Surat"
+                  target="_blank"
+                  rel="noopener"
+                  ><svg><use href="#pin" /></svg>Directions</a
+                >
+              </div>
+            </article>
+            <article class="event" style="--i: 2">
+              <img
+                class="event-photo"
+                src="images/web/img-5223.jpg"
+                style="--fy: 14%; --fy-m: 26%"
+                alt=""
+                width="900"
+                height="1600"
+                loading="lazy"
+              />
+              <div class="event-body">
+                <img
+                  class="event-corner"
+                  src="assets/art/web/18-gold-corner.webp"
+                  alt=""
+                  width="197"
+                  height="200"
+                  loading="lazy"
+                />
+                <h3>Wedding Dinner</h3>
+                <p class="when-date">Thursday, 25 February 2027</p>
+                <p class="meta">9:00 PM · Govindji Farm</p>
+                <p>
+                  A dinner to celebrate the wedding of Chi. Shiv and Chi.
+                  Vaibhavi. Please join us with your family.
+                </p>
+                <a
+                  class="map"
+                  href="https://www.google.com/maps/search/?api=1&amp;query=Govindji+Farm+Bhimrad+Surat"
+                  target="_blank"
+                  rel="noopener"
+                  ><svg><use href="#pin" /></svg>Directions</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Satkar Samarambh -->
+      <section id="reception">
+        <div class="wrap">
+          <div class="head reveal">
+            <p class="eyebrow">Satkar Samarambh</p>
+            <h2>Reception</h2>
+            <div class="divider">
+              <svg><use href="#lotus" /></svg>
+            </div>
+          </div>
+          <div class="deck">
+            <article class="event" style="--i: 0">
+              <img
+                class="event-photo"
+                src="images/web/img-3470.jpg"
+                style="--fy: 4%; --fy-m: 6%"
+                alt=""
+                width="900"
+                height="1600"
+                loading="lazy"
+              />
+              <div class="event-body">
+                <img
+                  class="event-corner"
+                  src="assets/art/web/18-gold-corner.webp"
+                  alt=""
+                  width="197"
+                  height="200"
+                  loading="lazy"
+                />
+                <h3>Reception</h3>
+                <p class="when-date">Tuesday, 2 March 2027</p>
+                <p class="meta">8:00 PM · Lakshmi Farm</p>
+                <p>
+                  To celebrate the beginning of Chi. Shiv and Chi. Vaibhavi's
+                  life together (Samvat 2083, Maha Vad Dasam). You are warmly
+                  invited.
+                </p>
+                <p class="addr">
+                  Lakshmi Farm, opposite Suman Smit PM Yojana, Bhimrad Gam,
+                  Surat
+                </p>
+                <a
+                  class="map"
+                  href="https://www.google.com/maps/search/?api=1&amp;query=Lakshmi+Farm+Bhimrad+Surat"
+                  target="_blank"
+                  rel="noopener"
+                  ><svg><use href="#pin" /></svg>Directions</a
+                >
+              </div>
+            </article>
+          </div>
+          <p class="host reveal">
+            <span class="eyebrow">Eager to welcome you</span
+            ><b>The Taliyawala Family</b>
+          </p>
+        </div>
+      </section>
+
+      <div class="band-wrap reveal">
+        <div class="band peach" aria-hidden="true">
+          <img
+            class="banana l"
+            src="assets/art/web/07-banana-plant.webp"
+            alt=""
+            width="475"
+            height="520"
+            loading="lazy"
+          />
+          <img
+            class="banana r flip"
+            src="assets/art/web/07-banana-plant.webp"
+            alt=""
+            width="475"
+            height="520"
+            loading="lazy"
+          />
+          <div class="stage">
+            <div class="sanctum"><i class="glow"></i></div>
+            <img
+              class="shrinathji"
+              src="assets/art/web/01-shrinathji-full.webp"
+              alt=""
+              width="519"
+              height="1060"
+              loading="lazy"
+            />
+            <img
+              class="arch"
+              src="assets/art/web/03-arch-gateway.webp"
+              alt=""
+              width="1300"
+              height="1247"
+              loading="lazy"
+            />
+          </div>
+          <img
+            class="pea l"
+            src="assets/art/web/06-peacock.webp"
+            alt=""
+            width="297"
+            height="640"
+            loading="lazy"
+          />
+          <img
+            class="pea r flip"
+            src="assets/art/web/06-peacock.webp"
+            alt=""
+            width="297"
+            height="640"
+            loading="lazy"
+          />
+          <img
+            class="herd l flip"
+            src="assets/art/web/05-cows-left.webp"
+            alt=""
+            width="900"
+            height="518"
+            loading="lazy"
+          />
+          <img
+            class="herd r"
+            src="assets/art/web/05-cows-left.webp"
+            alt=""
+            width="900"
+            height="518"
+            loading="lazy"
+          />
         </div>
       </div>
-    </div>
-  </section>
 
-
-  <!-- Mangalik Prasango -->
-  <section id="ceremonies">
-    <div class="wrap">
-      <div class="head reveal">
-        <p class="eyebrow">Mangalik Prasango</p>
-        <h2>Pre-wedding Ceremonies</h2>
-        <div class="divider"><svg><use href="#lotus"/></svg></div>
-      </div>
-      <div class="deck">
-        <article class="event" style="--i:0">
-          <img class="event-photo" src="images/web/img-4921.jpg" style="--fy:22%; --fy-m:33%" alt="" width="900" height="1600" loading="lazy">
-          <div class="event-body">
-            <img class="event-corner" src="assets/art/web/18-gold-corner.webp" alt="" width="197" height="200" loading="lazy">
-              <h3>Mosaliya</h3>
-              <p class="when-date">Monday, 8 February 2027</p>
-              <p class="meta">8:00 PM · Tahuko Farm</p>
-              <p>You are invited to the dinner held for Chi. Shiv's Mosaliya (Samvat 2083, Maha Sud Bij).</p>
-              <p class="addr">Shakuntala Orchard, near C.K. Pithawala College, Gaviyar, Surat</p>
-              <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Tahuko+Farm+Gaviyar+Surat" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Directions</a>
+      <!-- Photos -->
+      <section id="photos">
+        <div class="wrap">
+          <div class="head reveal">
+            <p class="eyebrow">Shiv &amp; Vaibhavi</p>
+            <h2>Cherished Moments</h2>
+            <div class="divider">
+              <svg><use href="#lotus" /></svg>
+            </div>
           </div>
-        </article>
-        <article class="event" data-main-only style="--i:1">
-          <img class="event-photo" src="images/web/img-5642.jpg" style="--fy:16%; --fy-m:30%" alt="" width="900" height="1600" loading="lazy">
-          <div class="event-body">
-            <img class="event-corner" src="assets/art/web/18-gold-corner.webp" alt="" width="197" height="200" loading="lazy">
-              <h3>Grahshanti</h3>
-              <p class="when-date">Wednesday, 24 February 2027</p>
-              <p class="meta">4:00 PM · At our residence</p>
-              <p>You are invited to Chi. Shiv's Grahshanti puja (Samvat 2083, Maha Vad Choth).</p>
-              <p class="addr">182/2, Vad Faliyu, opposite Kamnath Mandir, Bhimrad Gam, Surat</p>
-              <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Kamnath+Mahadev+Mandir+Bhimrad+Surat" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Directions</a>
+          <div class="gallery">
+            <a class="reveal" href="images/web/img-5070.jpg"
+              ><img
+                src="images/web/img-5070.jpg"
+                alt="Shiv and Vaibhavi in front of a carved arch"
+                loading="lazy"
+            /></a>
+            <a class="reveal" href="images/web/img-7540.jpg"
+              ><img
+                src="images/web/img-7540.jpg"
+                alt="Shiv and Vaibhavi dancing"
+                loading="lazy"
+            /></a>
+            <a class="reveal" href="images/web/img-5223.jpg"
+              ><img
+                src="images/web/img-5223.jpg"
+                alt="Shiv and Vaibhavi in matching outfits"
+                loading="lazy"
+            /></a>
+            <a class="reveal" href="images/web/img-3470.jpg"
+              ><img
+                src="images/web/img-3470.jpg"
+                alt="Shiv and Vaibhavi with a bouquet"
+                loading="lazy"
+            /></a>
+            <a class="reveal" href="images/web/img-4321.jpg"
+              ><img
+                src="images/web/img-4321.jpg"
+                alt="Shiv and Vaibhavi at an evening function"
+                loading="lazy"
+            /></a>
+            <a class="reveal" href="images/web/img-4921.jpg"
+              ><img
+                src="images/web/img-4921.jpg"
+                alt="Shiv and Vaibhavi in a garden"
+                loading="lazy"
+            /></a>
+            <a class="reveal" href="images/web/img-3481.jpg"
+              ><img
+                src="images/web/img-3481.jpg"
+                alt="Shiv and Vaibhavi at dusk"
+                loading="lazy"
+            /></a>
+            <a class="reveal" href="images/web/img-6338.jpg"
+              ><img
+                src="images/web/img-6338.jpg"
+                alt="Shiv and Vaibhavi on a day out"
+                loading="lazy"
+            /></a>
+            <a class="reveal" href="images/web/img-3751.jpg"
+              ><img
+                src="images/web/img-3751.jpg"
+                alt="Shiv and Vaibhavi at a festive gate"
+                loading="lazy"
+            /></a>
           </div>
-        </article>
-        <article class="event" data-main-only style="--i:2">
-          <img class="event-photo" src="images/web/img-4321.jpg" style="--fy:6%; --fy-m:5%" alt="" width="900" height="1600" loading="lazy">
-          <div class="event-body">
-            <img class="event-corner" src="assets/art/web/18-gold-corner.webp" alt="" width="197" height="200" loading="lazy">
-              <h3>Grahshanti Dinner</h3>
-              <p class="when-date">Wednesday, 24 February 2027</p>
-              <p class="meta">8:00 PM · Bhimrad S.M.C. Party Plot</p>
-              <p>Dinner following the Grahshanti puja.</p>
-              <p class="addr">Bhimrad S.M.C. Party Plot, Bhimrad Gam, Surat</p>
-              <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=SMC+Party+Plot+Bhimrad+Surat" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Directions</a>
-          </div>
-        </article>
-      </div>
-      <p class="host reveal"><span class="eyebrow">Hoping for your presence</span><b>The Taliyawala Family</b></p>
-    </div>
-  </section>
-
-  <!-- Wedding day -->
-  <section id="wedding" class="feature">
-    <div class="wrap">
-      <div class="head reveal">
-        <img class="mukh" src="assets/art/web/02-shrinathji-face.webp" alt="Shrinathji" width="400" height="520" loading="lazy">
-        <p class="eyebrow">Shubh Lagna · Thursday, 25 February 2027</p>
-        <h2>Wedding Day</h2>
-        <div class="divider"><svg><use href="#lotus"/></svg></div>
-        <p class="couple script">Shiv &amp; Vaibhavi</p>
-      </div>
-      <div class="deck">
-        <article class="event" style="--i:0">
-          <img class="event-photo" src="images/web/img-7540.jpg" style="--fy:26%; --fy-m:38%" alt="" width="900" height="1600" loading="lazy">
-          <div class="event-body">
-            <img class="event-corner" src="assets/art/web/18-gold-corner.webp" alt="" width="197" height="200" loading="lazy">
-              <h3>Baraat</h3>
-              <p class="when-date">Thursday, 25 February 2027</p>
-              <p class="meta">7:00 PM · From our residence</p>
-              <p>As they tie the knot, the baraat leaves our residence at 182/2, Vad Faliyu, opposite Kamnath Mandir, Bhimrad, and proceeds to Govindji Farm.</p>
-              <p class="addr">Govindji Farm, opposite Suman Smit PM Yojana, Bhimrad Gam, Surat</p>
-              <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Govindji+Farm+Bhimrad+Surat" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Directions</a>
-          </div>
-        </article>
-        <article class="event" style="--i:1">
-          <img class="event-photo" src="images/web/img-5070.jpg" style="--fy:34%; --fy-m:40%" alt="" width="900" height="1600" loading="lazy">
-          <div class="event-body">
-            <img class="event-corner" src="assets/art/web/18-gold-corner.webp" alt="" width="197" height="200" loading="lazy">
-              <h3>Hastmelap</h3>
-              <p class="when-date">Thursday, 25 February 2027</p>
-              <p class="meta">9:00 PM · Govindji Farm</p>
-              <p>They promise each other a lifetime together, joining hearts and hands as they step into married life. Please do come to bless the couple and add to their happiness.</p>
-              <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Govindji+Farm+Bhimrad+Surat" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Directions</a>
-          </div>
-        </article>
-        <article class="event" style="--i:2">
-          <img class="event-photo" src="images/web/img-5223.jpg" style="--fy:14%; --fy-m:26%" alt="" width="900" height="1600" loading="lazy">
-          <div class="event-body">
-            <img class="event-corner" src="assets/art/web/18-gold-corner.webp" alt="" width="197" height="200" loading="lazy">
-              <h3>Wedding Dinner</h3>
-              <p class="when-date">Thursday, 25 February 2027</p>
-              <p class="meta">9:00 PM · Govindji Farm</p>
-              <p>A dinner to celebrate the wedding of Chi. Shiv and Chi. Vaibhavi. Please join us with your family.</p>
-              <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Govindji+Farm+Bhimrad+Surat" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Directions</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- Satkar Samarambh -->
-  <section id="reception">
-    <div class="wrap">
-      <div class="head reveal">
-        <p class="eyebrow">Satkar Samarambh</p>
-        <h2>Reception</h2>
-        <div class="divider"><svg><use href="#lotus"/></svg></div>
-      </div>
-      <div class="deck">
-        <article class="event" style="--i:0">
-          <img class="event-photo" src="images/web/img-3470.jpg" style="--fy:4%; --fy-m:6%" alt="" width="900" height="1600" loading="lazy">
-          <div class="event-body">
-            <img class="event-corner" src="assets/art/web/18-gold-corner.webp" alt="" width="197" height="200" loading="lazy">
-              <h3>Reception</h3>
-              <p class="when-date">Tuesday, 2 March 2027</p>
-              <p class="meta">8:00 PM · Lakshmi Farm</p>
-              <p>To celebrate the beginning of Chi. Shiv and Chi. Vaibhavi's life together (Samvat 2083, Maha Vad Dasam). You are warmly invited.</p>
-              <p class="addr">Lakshmi Farm, opposite Suman Smit PM Yojana, Bhimrad Gam, Surat</p>
-              <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Lakshmi+Farm+Bhimrad+Surat" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Directions</a>
-          </div>
-        </article>
-      </div>
-      <p class="host reveal"><span class="eyebrow">Eager to welcome you</span><b>The Taliyawala Family</b></p>
-    </div>
-  </section>
-
-  <div class="band-wrap reveal">
-    <div class="band peach" aria-hidden="true">
-      <img class="banana l" src="assets/art/web/07-banana-plant.webp" alt="" width="475" height="520" loading="lazy">
-      <img class="banana r flip" src="assets/art/web/07-banana-plant.webp" alt="" width="475" height="520" loading="lazy">
-      <div class="stage">
-        <div class="sanctum"><i class="glow"></i></div>
-        <img class="shrinathji" src="assets/art/web/01-shrinathji-full.webp" alt="" width="519" height="1060" loading="lazy">
-        <img class="arch" src="assets/art/web/03-arch-gateway.webp" alt="" width="1300" height="1247" loading="lazy">
-      </div>
-      <img class="pea l" src="assets/art/web/06-peacock.webp" alt="" width="297" height="640" loading="lazy">
-      <img class="pea r flip" src="assets/art/web/06-peacock.webp" alt="" width="297" height="640" loading="lazy">
-      <img class="herd l flip" src="assets/art/web/05-cows-left.webp" alt="" width="900" height="518" loading="lazy">
-      <img class="herd r" src="assets/art/web/05-cows-left.webp" alt="" width="900" height="518" loading="lazy">
-    </div>
-  </div>
-
-  <!-- Photos -->
-  <section id="photos">
-    <div class="wrap">
-      <div class="head reveal">
-        <p class="eyebrow">Shiv &amp; Vaibhavi</p>
-        <h2>Cherished Moments</h2>
-        <div class="divider"><svg><use href="#lotus"/></svg></div>
-      </div>
-      <div class="gallery">
-        <a class="reveal" href="images/web/img-5070.jpg"><img src="images/web/img-5070.jpg" alt="Shiv and Vaibhavi in front of a carved arch" loading="lazy"></a>
-        <a class="reveal" href="images/web/img-7540.jpg"><img src="images/web/img-7540.jpg" alt="Shiv and Vaibhavi dancing" loading="lazy"></a>
-        <a class="reveal" href="images/web/img-5223.jpg"><img src="images/web/img-5223.jpg" alt="Shiv and Vaibhavi in matching outfits" loading="lazy"></a>
-        <a class="reveal" href="images/web/img-3470.jpg"><img src="images/web/img-3470.jpg" alt="Shiv and Vaibhavi with a bouquet" loading="lazy"></a>
-        <a class="reveal" href="images/web/img-4321.jpg"><img src="images/web/img-4321.jpg" alt="Shiv and Vaibhavi at an evening function" loading="lazy"></a>
-        <a class="reveal" href="images/web/img-4921.jpg"><img src="images/web/img-4921.jpg" alt="Shiv and Vaibhavi in a garden" loading="lazy"></a>
-        <a class="reveal" href="images/web/img-3481.jpg"><img src="images/web/img-3481.jpg" alt="Shiv and Vaibhavi at dusk" loading="lazy"></a>
-        <a class="reveal" href="images/web/img-6338.jpg"><img src="images/web/img-6338.jpg" alt="Shiv and Vaibhavi on a day out" loading="lazy"></a>
-        <a class="reveal" href="images/web/img-3751.jpg"><img src="images/web/img-3751.jpg" alt="Shiv and Vaibhavi at a festive gate" loading="lazy"></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Photo viewer for the gallery -->
-  <dialog class="lightbox" aria-label="Photo viewer">
-    <img alt="">
-    <button class="lb-btn lb-close" type="button" aria-label="Close photo"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-    <button class="lb-btn lb-prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
-    <button class="lb-btn lb-next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
-    <p class="lb-count" aria-live="polite"></p>
-  </dialog>
-
-  <!-- Nimantrak: from the kankotri envelope -->
-  <section id="contact" style="padding-top:0">
-    <div class="wrap">
-      <div class="card has-corners reveal" style="max-width:560px">
-        <p class="eyebrow">Invited by</p>
-        <h2 style="color:var(--maroon);font-size:2rem;margin-top:8px">Manish Gamanlal Taliyawala</h2>
-        <p class="parents">Bungalow No. 2 (182/2), Vad Faliyu, opposite Kamnath Mahadev, Bhimrad Gam, Surat</p>
-        <div class="phones">
-          <a class="btn ghost" href="tel:+919979703222"><svg><use href="#phone"/></svg>99797 03222</a>
-          <a class="btn ghost" href="tel:+919825130822"><svg><use href="#phone"/></svg>98251 30822</a>
         </div>
+      </section>
+
+      <!-- Photo viewer for the gallery -->
+      <dialog class="lightbox" aria-label="Photo viewer">
+        <img alt="" />
+        <button class="lb-btn lb-close" type="button" aria-label="Close photo">
+          <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+        <button
+          class="lb-btn lb-prev"
+          type="button"
+          aria-label="Previous photo"
+        >
+          <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" /></svg>
+        </button>
+        <button class="lb-btn lb-next" type="button" aria-label="Next photo">
+          <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+        </button>
+        <p class="lb-count" aria-live="polite"></p>
+      </dialog>
+
+      <!-- Nimantrak: from the kankotri envelope -->
+      <section id="contact" style="padding-top: 0">
+        <div class="wrap">
+          <div class="card has-corners reveal" style="max-width: 560px">
+            <p class="eyebrow">Invited by</p>
+            <h2 style="color: var(--maroon); font-size: 2rem; margin-top: 8px">
+              Manish Gamanlal Taliyawala
+            </h2>
+            <p class="parents">
+              Bungalow No. 2 (182/2), Vad Faliyu, opposite Kamnath Mahadev,
+              Bhimrad Gam, Surat
+            </p>
+            <div class="phones">
+              <a class="btn ghost" href="tel:+919979703222"
+                ><svg><use href="#phone" /></svg>99797 03222</a
+              >
+              <a class="btn ghost" href="tel:+919825130822"
+                ><svg><use href="#phone" /></svg>98251 30822</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="shrubs" aria-hidden="true"></div>
+    <footer>
+      <div class="foot-names">
+        <img
+          src="assets/art/web/19-shehnai-l.webp"
+          alt=""
+          width="227"
+          height="375"
+          loading="lazy"
+        />
+        <p class="script">Shiv &amp; Vaibhavi</p>
+        <img
+          src="assets/art/web/19-shehnai-r.webp"
+          alt=""
+          width="241"
+          height="413"
+          loading="lazy"
+        />
       </div>
-    </div>
-  </section>
-</main>
+      <p>25 · 02 · 2027 · Surat</p>
+      <p>|| May Shrinathji's grace always be with you ||</p>
+    </footer>
 
-<div class="shrubs" aria-hidden="true"></div>
-<footer>
-  <div class="foot-names">
-    <img src="assets/art/web/19-shehnai-l.webp" alt="" width="227" height="375" loading="lazy">
-    <p class="script">Shiv &amp; Vaibhavi</p>
-    <img src="assets/art/web/19-shehnai-r.webp" alt="" width="241" height="413" loading="lazy">
-  </div>
-  <p>25 · 02 · 2027 · Surat</p>
-  <p>|| May Shrinathji's grace always be with you ||</p>
-</footer>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <script src="assets/vendor/ScrollTrigger.min.js"></script>
+    <script>
+      // Countdown to the hastmelap: 25 Feb 2027, 9:00 PM IST
+      const at = new Date("2027-02-25T21:00:00+05:30").getTime();
+      const d = document.getElementById("d"),
+        h = document.getElementById("h"),
+        m = document.getElementById("m"),
+        sec = document.getElementById("sec");
+      const two = (n) => String(n).padStart(2, "0");
+      function tick() {
+        const s = Math.max(0, Math.floor((at - Date.now()) / 1000));
+        set(d, Math.floor(s / 86400));
+        set(h, two(Math.floor((s % 86400) / 3600)));
+        set(m, two(Math.floor((s % 3600) / 60)));
+        sec.textContent = two(s % 60); // changes every second, so no animation on it
+      }
+      const calm = matchMedia("(prefers-reduced-motion: reduce)");
+      let bump = null; // set by the GSAP block when motion is allowed
+      function set(el, v) {
+        if (el.textContent === String(v)) return;
+        const first = el.textContent === "–";
+        el.textContent = v;
+        if (!first && bump) bump(el);
+      }
+      tick();
+      setInterval(tick, 1000);
 
-<script src="assets/vendor/gsap.min.js"></script>
-<script src="assets/vendor/ScrollTrigger.min.js"></script>
-<script>
-  // Countdown to the hastmelap: 25 Feb 2027, 9:00 PM IST
-  const at = new Date('2027-02-25T21:00:00+05:30').getTime();
-  const d = document.getElementById('d'), h = document.getElementById('h'), m = document.getElementById('m'), sec = document.getElementById('sec');
-  const two = n => String(n).padStart(2, '0');
-  function tick() {
-    const s = Math.max(0, Math.floor((at - Date.now()) / 1000));
-    set(d, Math.floor(s / 86400)); set(h, two(Math.floor(s % 86400 / 3600))); set(m, two(Math.floor(s % 3600 / 60)));
-    sec.textContent = two(s % 60); // changes every second, so no animation on it
-  }
-  const calm = matchMedia('(prefers-reduced-motion: reduce)');
-  let bump = null; // set by the GSAP block when motion is allowed
-  function set(el, v) {
-    if (el.textContent === String(v)) return;
-    const first = el.textContent === '–';
-    el.textContent = v;
-    if (!first && bump) bump(el);
-  }
-  tick(); setInterval(tick, 1000);
-
-  // Gallery photo viewer: tap a photo to see it large; swipe or arrows to move, close with ✕, backdrop or Escape
-  const shots = [...document.querySelectorAll('.gallery a')], lb = document.querySelector('.lightbox'), lbImg = lb.querySelector('img'), lbCount = lb.querySelector('.lb-count');
-  let shot = 0;
-  function showShot(n) {
-    shot = (n + shots.length) % shots.length;
-    const thumb = shots[shot].querySelector('img');
-    lbImg.src = thumb.currentSrc || thumb.src; // same full-size file the gallery already loaded
-    lbImg.alt = thumb.alt;
-    lbCount.textContent = `${shot + 1} / ${shots.length}`;
-    lbImg.style.animation = 'none'; lbImg.offsetWidth; lbImg.style.animation = ''; // replay the fade for each photo
-  }
-  shots.forEach((a, n) => a.addEventListener('click', e => { e.preventDefault(); showShot(n); lb.showModal(); }));
-  lb.querySelector('.lb-prev').addEventListener('click', () => showShot(shot - 1));
-  lb.querySelector('.lb-next').addEventListener('click', () => showShot(shot + 1));
-  lb.querySelector('.lb-close').addEventListener('click', () => lb.close());
-  lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
-  lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') showShot(shot - 1); if (e.key === 'ArrowRight') showShot(shot + 1); });
-  let touchX = null;
-  lb.addEventListener('touchstart', e => { touchX = e.touches[0].clientX; }, { passive: true });
-  lb.addEventListener('touchend', e => {
-    if (touchX === null) return;
-    const dx = e.changedTouches[0].clientX - touchX; touchX = null;
-    if (Math.abs(dx) > 50) showShot(shot + (dx < 0 ? 1 : -1));
-  });
-
-  // Phone menu: the hamburger opens the section list; picking a section, Escape or tapping again closes it
-  const bar = document.querySelector('.bar'), menuBtn = bar.querySelector('.menu-btn');
-  function setMenu(open) {
-    bar.classList.toggle('open', open);
-    menuBtn.setAttribute('aria-expanded', open);
-    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-  }
-  menuBtn.addEventListener('click', () => setMenu(!bar.classList.contains('open')));
-  bar.querySelectorAll('ul a').forEach(a => a.addEventListener('click', () => setMenu(false)));
-  addEventListener('keydown', e => { if (e.key === 'Escape' && bar.classList.contains('open')) { setMenu(false); menuBtn.focus(); } });
-
-  // Mark the menu item for the section currently on screen
-  const links = new Map([...document.querySelectorAll('.bar ul a')].map(a => [a.hash.slice(1), a]));
-  const spy = new IntersectionObserver(es => es.forEach(e => {
-    if (!e.isIntersecting) return;
-    links.forEach(a => a.removeAttribute('aria-current'));
-    const cur = links.get(e.target.id);
-    if (!cur) return;
-    cur.setAttribute('aria-current', 'true');
-    cur.parentElement.parentElement.scrollTo({ left: cur.offsetLeft - 120, behavior: calm.matches ? 'auto' : 'smooth' }); // phones: keep it visible in the sliding menu
-  }), { rootMargin: '-45% 0px -50% 0px' });
-  links.forEach((a, id) => { const t = document.getElementById(id); if (t) spy.observe(t); });
-  spy.observe(document.getElementById('top')); // back at the opening screen: no menu item is current
-
-  // Stacking decks: lay a deck flat if any of its cards can't fit on screen below its sticky top
-  function fitDecks() {
-    document.querySelectorAll('.deck').forEach(d => {
-      d.classList.remove('flat');
-      d.classList.toggle('flat', [...d.children].some(c => c.offsetHeight + parseFloat(getComputedStyle(c).top) > innerHeight));
-    });
-  }
-  fitDecks(); addEventListener('resize', fitDecks);
-
-  // ---------------- Motion: GSAP + ScrollTrigger ----------------
-  try {
-    if (window.gsap && window.ScrollTrigger) {
-      gsap.registerPlugin(ScrollTrigger);
-      const mm = gsap.matchMedia();
-      mm.add('(prefers-reduced-motion: no-preference)', () => {
-        gsap.defaults({ ease: 'power3.out', duration: 0.8 });
-
-        // Opening sequence: garland drops, words rise in order, the arch grows, plantains and peacocks rise, cows walk in
-        gsap.timeline()
-          .from('.garland-art', { yPercent: -45, autoAlpha: 0, duration: 0.9 })
-          .from('.hero-bg', { autoAlpha: 0, duration: 1.4 }, 0.2)
-          .from('.hero > .eyebrow, .hero h1, .date-row, .actions', { y: 16, autoAlpha: 0, stagger: 0.09 }, 0.15)
-          .from('.scene .stage', { y: 24, scale: 0.96, autoAlpha: 0, duration: 1.1 }, 0.45)
-          .from('.scene .banana', { y: 16, autoAlpha: 0, duration: 0.9 }, 0.7)
-          .from('.scene .pea', { y: 16, autoAlpha: 0, duration: 0.9 }, 0.8)
-          .from('.scene .herd.l', { xPercent: -45, autoAlpha: 0, duration: 1.3 }, 0.85)
-          .from('.scene .herd.r', { xPercent: 45, autoAlpha: 0, duration: 1.3 }, 0.85);
-
-        // Sections, cards and photos rise in as they arrive; whatever arrives together is staggered
-        gsap.set('.reveal', { autoAlpha: 0, y: 22 });
-        const show = batch => gsap.to(batch, { autoAlpha: 1, y: 0, stagger: 0.07, overwrite: true });
-        ScrollTrigger.batch('.reveal', { start: 'top 92%', once: true, onEnter: show, onLeave: show });
-
-        // Haveli panels: the herds walk in from either side, peacocks fade up
-        gsap.utils.toArray('.band-wrap').forEach(w => {
-          gsap.timeline({ scrollTrigger: { trigger: w, start: 'top 80%', once: true } })
-            .from(w.querySelector('.herd.l'), { xPercent: -35, autoAlpha: 0, duration: 1.3 }, 0.2)
-            .from(w.querySelector('.herd.r'), { xPercent: 35, autoAlpha: 0, duration: 1.3 }, 0.2)
-            .from(w.querySelectorAll('.pea'), { autoAlpha: 0, duration: 0.9 }, 0.3);
-        });
-
-        // Countdown: a changed number rises into place
-        bump = el => gsap.from(el, { y: 6, autoAlpha: 0, duration: 0.24 });
-        return () => { bump = null; };
+      // Gallery photo viewer: tap a photo to see it large; swipe or arrows to move, close with ✕, backdrop or Escape
+      const shots = [...document.querySelectorAll(".gallery a")],
+        lb = document.querySelector(".lightbox"),
+        lbImg = lb.querySelector("img"),
+        lbCount = lb.querySelector(".lb-count");
+      let shot = 0;
+      function showShot(n) {
+        shot = (n + shots.length) % shots.length;
+        const thumb = shots[shot].querySelector("img");
+        lbImg.src = thumb.currentSrc || thumb.src; // same full-size file the gallery already loaded
+        lbImg.alt = thumb.alt;
+        lbCount.textContent = `${shot + 1} / ${shots.length}`;
+        lbImg.style.animation = "none";
+        lbImg.offsetWidth;
+        lbImg.style.animation = ""; // replay the fade for each photo
+      }
+      shots.forEach((a, n) =>
+        a.addEventListener("click", (e) => {
+          e.preventDefault();
+          showShot(n);
+          lb.showModal();
+        }),
+      );
+      lb.querySelector(".lb-prev").addEventListener("click", () =>
+        showShot(shot - 1),
+      );
+      lb.querySelector(".lb-next").addEventListener("click", () =>
+        showShot(shot + 1),
+      );
+      lb.querySelector(".lb-close").addEventListener("click", () => lb.close());
+      lb.addEventListener("click", (e) => {
+        if (e.target === lb) lb.close();
       });
-    }
-  } finally {
-    document.documentElement.classList.remove('gsap-pending'); // never leave the opening screen hidden
-  }
-</script>
-</body>
+      lb.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowLeft") showShot(shot - 1);
+        if (e.key === "ArrowRight") showShot(shot + 1);
+      });
+      let touchX = null;
+      lb.addEventListener(
+        "touchstart",
+        (e) => {
+          touchX = e.touches[0].clientX;
+        },
+        { passive: true },
+      );
+      lb.addEventListener("touchend", (e) => {
+        if (touchX === null) return;
+        const dx = e.changedTouches[0].clientX - touchX;
+        touchX = null;
+        if (Math.abs(dx) > 50) showShot(shot + (dx < 0 ? 1 : -1));
+      });
+
+      // Phone menu: the hamburger opens the section list; picking a section, Escape or tapping again closes it
+      const bar = document.querySelector(".bar"),
+        menuBtn = bar.querySelector(".menu-btn");
+      function setMenu(open) {
+        bar.classList.toggle("open", open);
+        menuBtn.setAttribute("aria-expanded", open);
+        menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      }
+      menuBtn.addEventListener("click", () =>
+        setMenu(!bar.classList.contains("open")),
+      );
+      bar
+        .querySelectorAll("ul a")
+        .forEach((a) => a.addEventListener("click", () => setMenu(false)));
+      addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && bar.classList.contains("open")) {
+          setMenu(false);
+          menuBtn.focus();
+        }
+      });
+
+      // Mark the menu item for the section currently on screen
+      const links = new Map(
+        [...document.querySelectorAll(".bar ul a")].map((a) => [
+          a.hash.slice(1),
+          a,
+        ]),
+      );
+      const spy = new IntersectionObserver(
+        (es) =>
+          es.forEach((e) => {
+            if (!e.isIntersecting) return;
+            links.forEach((a) => a.removeAttribute("aria-current"));
+            const cur = links.get(e.target.id);
+            if (!cur) return;
+            cur.setAttribute("aria-current", "true");
+            cur.parentElement.parentElement.scrollTo({
+              left: cur.offsetLeft - 120,
+              behavior: calm.matches ? "auto" : "smooth",
+            }); // phones: keep it visible in the sliding menu
+          }),
+        { rootMargin: "-45% 0px -50% 0px" },
+      );
+      links.forEach((a, id) => {
+        const t = document.getElementById(id);
+        if (t) spy.observe(t);
+      });
+      spy.observe(document.getElementById("top")); // back at the opening screen: no menu item is current
+
+      // Stacking decks: lay a deck flat if any of its cards can't fit on screen below its sticky top
+      function fitDecks() {
+        document.querySelectorAll(".deck").forEach((d) => {
+          d.classList.remove("flat");
+          d.classList.toggle(
+            "flat",
+            [...d.children].some(
+              (c) =>
+                c.offsetHeight + parseFloat(getComputedStyle(c).top) >
+                innerHeight,
+            ),
+          );
+        });
+      }
+      fitDecks();
+      addEventListener("resize", fitDecks);
+
+      // ---------------- Motion: GSAP + ScrollTrigger ----------------
+      try {
+        if (window.gsap && window.ScrollTrigger) {
+          gsap.registerPlugin(ScrollTrigger);
+          const mm = gsap.matchMedia();
+          mm.add("(prefers-reduced-motion: no-preference)", () => {
+            gsap.defaults({ ease: "power3.out", duration: 0.8 });
+
+            // Opening sequence: garland drops, words rise in order, the arch grows, plantains and peacocks rise, cows walk in
+            gsap
+              .timeline()
+              .from(".garland-art", {
+                yPercent: -45,
+                autoAlpha: 0,
+                duration: 0.9,
+              })
+              .from(".hero-bg", { autoAlpha: 0, duration: 1.4 }, 0.2)
+              .from(
+                ".hero > .eyebrow, .hero h1, .date-row, .actions",
+                { y: 16, autoAlpha: 0, stagger: 0.09 },
+                0.15,
+              )
+              .from(
+                ".scene .stage",
+                { y: 24, scale: 0.96, autoAlpha: 0, duration: 1.1 },
+                0.45,
+              )
+              .from(
+                ".scene .banana",
+                { y: 16, autoAlpha: 0, duration: 0.9 },
+                0.7,
+              )
+              .from(".scene .pea", { y: 16, autoAlpha: 0, duration: 0.9 }, 0.8)
+              .from(
+                ".scene .herd.l",
+                { xPercent: -45, autoAlpha: 0, duration: 1.3 },
+                0.85,
+              )
+              .from(
+                ".scene .herd.r",
+                { xPercent: 45, autoAlpha: 0, duration: 1.3 },
+                0.85,
+              );
+
+            // Sections, cards and photos rise in as they arrive; whatever arrives together is staggered
+            gsap.set(".reveal", { autoAlpha: 0, y: 22 });
+            const show = (batch) =>
+              gsap.to(batch, {
+                autoAlpha: 1,
+                y: 0,
+                stagger: 0.07,
+                overwrite: true,
+              });
+            ScrollTrigger.batch(".reveal", {
+              start: "top 92%",
+              once: true,
+              onEnter: show,
+              onLeave: show,
+            });
+
+            // Haveli panels: the herds walk in from either side, peacocks fade up
+            gsap.utils.toArray(".band-wrap").forEach((w) => {
+              gsap
+                .timeline({
+                  scrollTrigger: { trigger: w, start: "top 80%", once: true },
+                })
+                .from(
+                  w.querySelector(".herd.l"),
+                  { xPercent: -35, autoAlpha: 0, duration: 1.3 },
+                  0.2,
+                )
+                .from(
+                  w.querySelector(".herd.r"),
+                  { xPercent: 35, autoAlpha: 0, duration: 1.3 },
+                  0.2,
+                )
+                .from(
+                  w.querySelectorAll(".pea"),
+                  { autoAlpha: 0, duration: 0.9 },
+                  0.3,
+                );
+            });
+
+            // Countdown: a changed number rises into place
+            bump = (el) =>
+              gsap.from(el, { y: 6, autoAlpha: 0, duration: 0.24 });
+            return () => {
+              bump = null;
+            };
+          });
+        }
+      } finally {
+        document.documentElement.classList.remove("gsap-pending"); // never leave the opening screen hidden
+      }
+    </script>
+  </body>
 </html>
