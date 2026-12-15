@@ -4,10 +4,10 @@ Source: the printed kankotri only (5 photos in `wedding-details/`). The schedule
 Values I read from small Gujarati print in the photos are marked (?).
 
 ## Couple and families
-- **Groom:** Chi. Shiv (C.A.), ચિ. શિવ. Son (suputra) of A.Sau. Vaishaliben and Shri Manishkumar Gamanlal Taliyawala.
-- **Bride:** Chi. Vaibhavi (C.A.), ચિ. વૈભવી. Daughter (suputri) of A.Sau. Padminiben and Shri Rajeshkumar Manharlal Khamaniwala (?).
+- **Groom:** Shiv (C.A.), શિવ. Son (suputra) of Mrs. Vaishaliben and Mr. Manishkumar Gamanlal Taliyawala.
+- **Bride:** Vaibhavi (C.A.), વૈભવી. Daughter (suputri) of Mrs. Padminiben and Mr. Rajeshkumar Manharlal Khamaniwala (?).
 - **Blessings:** Kuldevi Shri Chamunda Maa and Shri Ranchhodraiji.
-- **Li. Snehadhin:** Late Gamanlal Mancharam Taliyawala, G.Sw. (Gangaswarup) Vasantiben Gamanlal Taliyawala, Shri Manishbhai Gamanlal Taliyawala, A.Sau. Vaishaliben Manishbhai Taliyawala.
+- **Li. Snehadhin:** Late Gamanlal Mancharam Taliyawala, G.Sw. (Gangaswarup) Vasantiben Gamanlal Taliyawala, Mr. Manishbhai Gamanlal Taliyawala, Mrs. Vaishaliben Manishbhai Taliyawala.
 - **Nimantrak (inviter):** Manish Gamanlal Taliyawala, Bungalow No. 2 (182/2; printed twice inside the card, the cover may read 183/2), Vad Faliyu, opp. Kamnath Mahadev, Bhimrad Gam, Surat.
 - **Phone (shown on the site, confirmed; digits read from the card, so verify):** 99797 03222, 98251 30822
 - **Darshanabhilashi / Aavkarva Atur:** Taliyawala Parivar
