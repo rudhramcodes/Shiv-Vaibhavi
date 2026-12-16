@@ -143,7 +143,7 @@
       }
       .bar ul {
         display: flex;
-        gap: 22px;
+        gap: clamp(12px, 5.4vw - 28px, 22px); /* tighter on small tablets, so all six links fit beside the sound button */
         list-style: none;
         padding: 0;
         margin-left: auto;
@@ -236,6 +236,75 @@
         scale: 1 1;
       }
 
+      /* music on/off: sound waves ripple out when playing, a cross draws in when muted */
+      .sound-btn {
+        position: relative;
+        flex: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        margin-right: -10px; /* lines the icon, not its tap area, up with the page edge */
+        padding: 0;
+        border: 0;
+        border-radius: 50%;
+        background: none;
+        color: var(--maroon);
+        cursor: pointer;
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+        transition: color 0.15s var(--ease-out);
+      }
+      .sound-btn::after {
+        content: "";
+        position: absolute;
+        inset: 4px;
+        border: 1.5px solid var(--gold);
+        border-radius: 50%;
+        opacity: 0;
+        pointer-events: none;
+      }
+      .sound-btn svg {
+        width: 24px;
+        height: 24px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        transition: scale 0.16s var(--ease-out);
+      }
+      .sound-btn:active svg {
+        scale: 0.86;
+      }
+      .sound-btn .wave {
+        opacity: 0;
+        scale: 0.6;
+        transform-origin: 11px 12px;
+        transition:
+          opacity 0.2s var(--ease-out),
+          scale 0.2s var(--ease-out);
+      }
+      .sound-btn .cross {
+        stroke-dasharray: 9;
+        transition:
+          stroke-dashoffset 0.2s var(--ease-out),
+          opacity 0.2s var(--ease-out);
+      }
+      .sound-btn[aria-pressed="true"] .wave {
+        opacity: 1;
+        scale: 1;
+      }
+      .sound-btn[aria-pressed="true"] .wave + .wave,
+      .sound-btn[aria-pressed="false"] .cross + .cross {
+        transition-delay: 0.07s;
+      }
+      .sound-btn[aria-pressed="true"] .cross {
+        stroke-dashoffset: 9;
+        opacity: 0;
+      }
+
       /* skip link: hidden until a keyboard user tabs to it */
       .skip {
         position: fixed;
@@ -251,6 +320,111 @@
       }
       .skip:focus-visible {
         translate: none;
+      }
+
+      /* ---------- welcome screen ----------
+     Two paper doors, each carrying half of the gold frame. The tap closes the dialog; the doors then part over the page
+     (browsers without allow-discrete just show the page at once). */
+      .welcome {
+        position: fixed;
+        inset: 0;
+        z-index: 60;
+        width: 100%;
+        height: 100%;
+        max-width: none;
+        max-height: none;
+        padding: 24px;
+        border: 0;
+        overflow: hidden;
+        background: none;
+        color: inherit;
+        text-align: center;
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+        transition:
+          display 1.1s allow-discrete,
+          overlay 1.1s allow-discrete;
+      }
+      .welcome[open] {
+        display: grid;
+        place-items: center;
+      }
+      .welcome:not([open]) {
+        display: none; /* also hides it in old browsers that don't know <dialog> */
+        pointer-events: none;
+        place-items: center;
+      }
+      .welcome::backdrop {
+        background: none;
+      }
+      .welcome .door {
+        position: absolute;
+        inset: 0 50% 0 0;
+        background: var(--paper) url("assets/art/web/kankotri-paper.svg") 0 0 /
+          160px 160px;
+        transition: translate 1.1s var(--ease-in-out);
+      }
+      .welcome .door + .door {
+        inset: 0 0 0 50%;
+      }
+      .welcome .door::after {
+        content: "";
+        position: absolute;
+        inset: 12px 0 12px 12px;
+        border: solid transparent;
+        border-width: 88px 0 88px 88px;
+        border-image: url("assets/art/web/14-card-frame.webp") 305 303 / 88px 0
+          88px 88px round;
+      }
+      .welcome .door + .door::after {
+        inset: 12px 12px 12px 0;
+        border-width: 88px 88px 88px 0;
+        border-image-width: 88px 88px 88px 0;
+      }
+      .welcome:not([open]) .door {
+        translate: -101% 0;
+      }
+      .welcome:not([open]) .door + .door {
+        translate: 101% 0;
+      }
+      .welcome-in {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        transition:
+          opacity 0.25s var(--ease-out),
+          scale 0.25s var(--ease-out);
+      }
+      .welcome:not([open]) .welcome-in {
+        opacity: 0;
+        scale: 0.97;
+      }
+      .welcome-in img {
+        width: auto;
+        height: clamp(120px, 30vh, 270px);
+      }
+      .welcome-in .script {
+        margin: 14px 0 22px;
+        font-size: clamp(2.6rem, 12.4vw, 5.4rem);
+        line-height: 1.15;
+        color: var(--maroon);
+      }
+      .welcome-in .amp {
+        padding: 0 0.1em;
+        font-size: 0.7em;
+        color: var(--gold-dk);
+      }
+      .welcome-in .btn {
+        font-family: inherit;
+      }
+      html:has(.welcome[open]) {
+        overflow: hidden;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .welcome .door {
+          transition: none;
+        }
       }
 
       /* ---------- hero ---------- */
@@ -1167,6 +1341,9 @@
         .bar ul a:hover {
           color: var(--teal);
         }
+        .sound-btn:hover {
+          color: var(--teal);
+        }
         .bar ul a:hover::after,
         .map:hover::after {
           scale: 1 1;
@@ -1303,6 +1480,11 @@
         /* section menu: a hamburger that drops a full-width list below the bar */
         .menu-btn {
           display: inline-flex;
+          order: 1;
+          margin-left: -16px; /* sits beside the sound button */
+        }
+        .sound-btn {
+          margin: 0 0 0 auto;
         }
         .bar ul {
           position: absolute;
@@ -1482,6 +1664,27 @@
       </defs>
     </svg>
 
+    <!-- Welcome screen: the tap that opens the invitation is also what lets phones play the music -->
+    <dialog class="welcome" aria-label="Welcome">
+      <i class="door"></i><i class="door"></i>
+      <div class="welcome-in">
+        <img
+          src="assets/art/web/02-shrinathji-face.webp"
+          alt="Shrinathji"
+          width="400"
+          height="520"
+        />
+        <p class="script">Shiv <span class="amp">&amp;</span> Vaibhavi</p>
+        <button class="btn" type="button">Tap to open</button>
+      </div>
+    </dialog>
+    <script>
+      // shown right here, before the page paints behind it
+      const welcome = document.querySelector(".welcome");
+      welcome.showModal?.();
+      welcome.addEventListener("click", () => welcome.close());
+    </script>
+
     <a class="skip" href="#invitation">Skip to the invitation</a>
 
     <nav class="bar" aria-label="Sections">
@@ -1506,6 +1709,21 @@
           <li><a href="#photos">Photos</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
+        <button
+          class="sound-btn"
+          type="button"
+          aria-pressed="false"
+          aria-label="Background music"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M11 5 6 9H2v6h4l5 4z" />
+            <path class="wave" d="M15.5 8.5a5 5 0 0 1 0 7" />
+            <path class="wave" d="M19 5a10 10 0 0 1 0 14" />
+            <path class="cross" d="m16 9 6 6" />
+            <path class="cross" d="m22 9-6 6" />
+          </svg>
+        </button>
+        <audio src="assets/audio/music.m4a" loop preload="auto"></audio>
       </div>
     </nav>
 
@@ -2340,6 +2558,45 @@
         }
       });
 
+      // Music: browsers block sound until the guest interacts, so it starts on load if allowed, otherwise on the first tap or key
+      const song = bar.querySelector("audio"),
+        soundBtn = bar.querySelector(".sound-btn"),
+        firstTap = new AbortController();
+      const playSong = () => song.play().catch(() => song.pause()); // refused or offline: the icon goes back to mute
+      const showSound = () =>
+        soundBtn.setAttribute("aria-pressed", !song.paused);
+      song.addEventListener("play", showSound);
+      song.addEventListener("pause", showSound);
+      song.addEventListener("play", () => firstTap.abort(), { once: true });
+      soundBtn.addEventListener("click", () => {
+        firstTap.abort();
+        song.paused ? playSong() : song.pause();
+        navigator.vibrate?.(10);
+        if (!calm.matches)
+          soundBtn.animate(
+            [
+              { opacity: 0.9, scale: 0.7 },
+              { opacity: 0, scale: 1.25 },
+            ],
+            { duration: 450, easing: "ease-out", pseudoElement: "::after" },
+          );
+      });
+      const autoStart = (e) => {
+        if (!document.hidden && !soundBtn.contains(e.target)) playSong();
+      };
+      ["click", "touchend", "keydown"].forEach((type) =>
+        document.addEventListener(type, autoStart, { signal: firstTap.signal }),
+      );
+      if (!document.hidden) playSong(); // autoplay straight away wherever the browser allows it
+      // silent while the guest is in another tab or app, e.g. after tapping Directions or a phone number
+      let resumeSong = document.hidden; // opened in a background tab: start once it is looked at
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden) {
+          resumeSong = !song.paused;
+          song.pause();
+        } else if (resumeSong) playSong();
+      });
+
       // Mark the menu item for the section currently on screen
       const links = new Map(
         [...document.querySelectorAll(".bar ul a")].map((a) => [
@@ -2394,8 +2651,12 @@
             gsap.defaults({ ease: "power3.out", duration: 0.8 });
 
             // Opening sequence: garland drops, words rise in order, the arch grows, plantains and peacocks rise, cows walk in
-            gsap
-              .timeline()
+            // (it waits for the welcome screen to open)
+            const opening = gsap.timeline({ paused: welcome.open });
+            welcome.addEventListener("close", () => opening.play(), {
+              once: true,
+            });
+            opening
               .from(".garland-art", {
                 yPercent: -45,
                 autoAlpha: 0,
