@@ -1472,7 +1472,7 @@
           min-height: 0;
         }
         .event-photo {
-          height: clamp(140px, 24vh, 210px);
+          height: clamp(200px, 36svh, 320px); /* svh: sized to the screen with the browser bar showing, so stacked cards still fit */
           aspect-ratio: auto;
           object-position: 50% var(--fy-m, var(--fy, 18%));
         } /* phone strip: its own face focus point per photo (--fy-m) */
